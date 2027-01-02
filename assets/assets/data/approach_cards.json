@@ -1,0 +1,2689 @@
+{
+  "version": 1,
+  "about": "Approach cards for the Cue app and the goal-drafting proxy. Built by docs/approach-cards/tools/build-app-cards.mjs on the docs/approach-cards branch of cue-flutter; edit the sources there, never this file.",
+  "footer": "From the sources below",
+  "badges": {
+    "time": "Moves on by time",
+    "mixed": "Time and accuracy",
+    "accuracy": "Moves on by accuracy",
+    "none": "No set rule for moving on"
+  },
+  "criterion_sources": [
+    "approach",
+    "guru_default",
+    "study",
+    "cue_suggestion"
+  ],
+  "cards": [
+    {
+      "id": "minimal-pairs",
+      "name": "Minimal pairs",
+      "full_name": "Minimal pairs (minimal oppositions; conventional minimal pair approach)",
+      "area": "speech-sound",
+      "aliases": [
+        "Minimal pair",
+        "Minimal oppositions"
+      ],
+      "modules": [
+        "SSD"
+      ],
+      "chip_areas": [
+        "speech-sound-disorders"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Minimal pairs, also called minimal oppositions, uses pairs of words that differ by only one phoneme or a single feature that changes the meaning.",
+        "The targets are contrasting word pairs, not individual sounds, used to help establish contrasts not present in the child's phonological system."
+      ],
+      "when_it_fits": [
+        "Contrast approaches are frequently used for phonological error patterns, and ASHA says children with a few speech errors may benefit most from this one.",
+        "One tutorial says the conventional approach should be restricted to children with a small number of errors, that is, older children or children with mild speech sound disorder."
+      ],
+      "how_progress_is_judged": [],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Speech Sound Disorders: Articulation and Phonology (Treatment: Phonological Contrast Approaches, Minimal oppositions).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/"
+        },
+        {
+          "citation": "Weiner, F. F. (1981). Treatment of Phonological Disability Using the Method of Meaningful Minimal Contrast: Two Case Studies. Journal of Speech and Hearing Disorders, 46(1), 97-103. DOI 10.1044/jshd.4601.97.",
+          "url": "https://doi.org/10.1044/jshd.4601.97"
+        },
+        {
+          "citation": "Storkel, H. L. (2022). Minimal, Maximal, or Multiple: Which Contrastive Intervention Approach to Use With Children With Speech Sound Disorders? Language, Speech, and Hearing Services in Schools, 53(3), 632-645. DOI 10.1044/2021_LSHSS-21-00105.",
+          "url": "https://doi.org/10.1044/2021_LSHSS-21-00105"
+        }
+      ],
+      "strength": "Evidence: thin, including a report on two children"
+    },
+    {
+      "id": "cycles",
+      "name": "Cycles",
+      "full_name": "Cycles Phonological Remediation Approach (Hodson & Paden)",
+      "area": "speech-sound",
+      "aliases": [
+        "Cycles approach",
+        "Cycles Phonological Remediation Approach"
+      ],
+      "modules": [
+        "SSD"
+      ],
+      "chip_areas": [
+        "speech-sound-disorders"
+      ],
+      "propose": "yes",
+      "progress_kind": "time",
+      "what_it_is": [
+        "Cycles targets phonological pattern errors: one or more patterns are worked on in each cycle, and the next cycle moves to different patterns.",
+        "A cycle is used to stimulate a sound or pattern to emerge, not to produce mastery of it."
+      ],
+      "when_it_fits": [
+        "It is designed for children with highly unintelligible speech who have extensive omissions, some substitutions and a restricted use of consonants.",
+        "It is described as a method for severe speech sound disorders in preschool and school-age children, and ASHA says it can be used with multilingual learners."
+      ],
+      "how_progress_is_judged": [
+        "A new sound or pattern is taken up every few sessions regardless of the child's proficiency, and new patterns are targeted before old ones are fully learned.",
+        "ASHA states there is no set level of mastery within a cycle, and patterns are recycled until they are present in the child's spontaneous speech."
+      ],
+      "timing_default": "2 weeks per pattern",
+      "timing_source": "Guru's default",
+      "timing_label": "Guru's default",
+      "timing_notes": [
+        "In the study: 1 week per pattern (Rudolph & Wendt, 2014).",
+        "No set mastery level within a cycle (ASHA)."
+      ],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "guru_default",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Speech Sound Disorders – Articulation and Phonology (Treatment Options: Cycles Approach).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/"
+        },
+        {
+          "citation": "Rudolph, J. M., & Wendt, O. (2014). The efficacy of the cycles approach: A multiple baseline design. Journal of Communication Disorders, 47, 1-16. DOI 10.1016/j.jcomdis.2013.12.003.",
+          "url": "https://doi.org/10.1016/j.jcomdis.2013.12.003"
+        },
+        {
+          "citation": "Redman, N., Brumbaugh, K., & Farquharson, K. (2026). Does Auditory Stimulation Matter? A Single-Subject Design Examining the Active Ingredients Within a Modified Cycles Approach. Seminars in Speech and Language, 47(3), 110-125. DOI 10.1055/a-2719-4944.",
+          "url": "https://doi.org/10.1055/a-2719-4944"
+        }
+      ],
+      "strength": "Evidence: thin, from two small studies of three children each"
+    },
+    {
+      "id": "complexity-approach",
+      "name": "Complexity approach",
+      "full_name": "Complexity approach (Gierut and colleagues)",
+      "area": "speech-sound",
+      "aliases": [
+        "Complexity"
+      ],
+      "modules": [
+        "SSD"
+      ],
+      "chip_areas": [
+        "speech-sound-disorders"
+      ],
+      "propose": "yes",
+      "progress_kind": "mixed",
+      "what_it_is": [
+        "A way of choosing first therapy targets: more complex, linguistically marked elements not yet in the child's phonological system, to encourage cascading, generalised learning of sounds.",
+        "Clusters, fricatives and affricates count as more complex than other sound classes, and the least stimulable sounds as the most complex."
+      ],
+      "when_it_fits": [
+        "The studies pooled in one review involved children with speech sound disorders, all native English speakers aged 3;5 to 6;10.",
+        "In one trial on late-acquired sounds with English-speaking children, those aged 4 to 5 learned the treated sounds as well as those aged 7 to 8."
+      ],
+      "how_progress_is_judged": [
+        "In the studies pooled in one review, therapy ran to a criterion of 75–90%, to a limit of 20 sessions or fewer, or both.",
+        "In one trial, children left the imitation phase at 75% accuracy across 2 consecutive sessions or after 14 sessions, and the spontaneous phase at 90% across 3 or after 24."
+      ],
+      "timing_default": "Imitation: 75% in 2 sessions in a row, or 14 sessions at most. Spontaneous: 90% in 3 sessions in a row, or 24 sessions at most",
+      "timing_source": "Krueger & Storkel (2023). A 2021 meta-analysis found studies used 75–90% criteria, 20 sessions or fewer, or both.",
+      "timing_label": "Krueger & Storkel (2023)",
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Speech Sound Disorders-Articulation and Phonology.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/"
+        },
+        {
+          "citation": "Maggu, A. R., Kager, R., To, C. K. S., Kwan, J. S. K., & Wong, P. C. M. (2021). Effect of Complexity on Speech Sound Development: Evidence From Meta-Analysis Review of Treatment-Based Studies. Frontiers in Psychology, 12, 651900. DOI 10.3389/fpsyg.2021.651900.",
+          "url": "https://doi.org/10.3389/fpsyg.2021.651900"
+        },
+        {
+          "citation": "Krueger, B. I., & Storkel, H. L. (2023). The impact of age on the treatment of late-acquired sounds in children with speech sound disorders. Clinical Linguistics & Phonetics, 37(9), 783-801. DOI 10.1080/02699206.2022.2093130.",
+          "url": "https://doi.org/10.1080/02699206.2022.2093130"
+        }
+      ],
+      "strength": "Evidence: one meta-analysis of 12 studies, with samples as small as one child"
+    },
+    {
+      "id": "traditional-articulation",
+      "name": "Traditional articulation",
+      "full_name": "Traditional articulation therapy (Van Riper)",
+      "area": "speech-sound",
+      "aliases": [
+        "Traditional articulation therapy",
+        "Traditional articulation drill",
+        "Traditional articulation approach",
+        "Traditional"
+      ],
+      "modules": [
+        "SSD"
+      ],
+      "chip_areas": [
+        "speech-sound-disorders"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "It is considered a phonetic approach to articulation disorders and targets one phoneme at a time.",
+        "It has five steps: discrimination training, stimulability, sound stabilisation, generalisation and maintenance."
+      ],
+      "when_it_fits": [
+        "In one trial with Portuguese children aged 4.0 to 6.7 years with phonologically based speech sound disorder, articulation therapy and phonological therapy both improved speech.",
+        "In that trial, phonological therapy showed a more significant improvement in PCC score and greater generalisation to untreated words."
+      ],
+      "how_progress_is_judged": [
+        "Sound stabilisation covers isolation, syllables, words, phrases, sentences and conversation, and once the phoneme is produced it is practised in different syllable structures.",
+        "Phonologic treatments have traditionally taught a target sound from presumed easy tasks to harder ones, though one study suggests this order may be unnecessary."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "Herreras Mercado, R., Simpson, K., & Bellom-Rohrbacher, K. H. (2019). Effect of Prompts for Restructuring Oral Muscular Phonetic Targets (PROMPT) on Compensatory Articulation in Children With Cleft Palate/Lip. Global Pediatric Health, 6, 2333794X19851417. DOI 10.1177/2333794x19851417.",
+          "url": "https://doi.org/10.1177/2333794x19851417"
+        },
+        {
+          "citation": "Lousada, M., Jesus, L. M. T., Capelas, S., Margaça, C., Simões, D., Valente, A., Hall, A., & Joffe, V. L. (2013). Phonological and articulation treatment approaches in Portuguese children with speech and language impairments: a randomized controlled intervention study. International Journal of Language & Communication Disorders, 48(2), 172-187. DOI 10.1111/j.1460-6984.2012.00191.x.",
+          "url": "https://doi.org/10.1111/j.1460-6984.2012.00191.x"
+        },
+        {
+          "citation": "Skelton, S. L. (2004). Concurrent task sequencing in single-phoneme phonologic treatment and generalization. Journal of Communication Disorders, 37(2), 131-155. DOI 10.1016/j.jcomdis.2003.08.002.",
+          "url": "https://doi.org/10.1016/j.jcomdis.2003.08.002"
+        }
+      ],
+      "strength": "Evidence: thin, with no clear definition of the approach"
+    },
+    {
+      "id": "multilingual-phonological-intervention",
+      "name": "Multilingual phonological intervention",
+      "full_name": "Multilingual phonological intervention (in the literature: the bilingual and cross-linguistic approaches to intervention with multilingual children; cross-linguistic generalisation in speech sound treatment)",
+      "area": "speech-sound",
+      "aliases": [],
+      "modules": [],
+      "chip_areas": [],
+      "propose": "no",
+      "progress_kind": "none",
+      "what_it_is": [
+        "One of two approaches for multilingual children, the bilingual approach, begins with constructs common to both languages or error patterns about equally frequent in both.",
+        "The other, the cross-linguistic approach, addresses needs noted in a specific language and may be used together with the bilingual approach."
+      ],
+      "when_it_fits": [
+        "The speech studies opened involved Spanish–English bilingual children aged 5 with speech sound disorders.",
+        "ASHA says the language of intervention is informed by language history, frequency of use, proficiency, environment, and family considerations and goals."
+      ],
+      "how_progress_is_judged": [
+        "In the studies opened, progress was tracked in both languages: one used probes in both languages, the other assessed target accuracy within and across languages."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Multilingual Service Delivery in Audiology and Speech-Language Pathology (ASHA Practice Portal, Professional Issues).",
+          "url": "https://www.asha.org/practice-portal/professional-issues/multilingual-service-delivery/"
+        },
+        {
+          "citation": "Gildersleeve-Neumann, C., & Goldstein, B. A. (2015). Cross-linguistic generalization in the treatment of two sequential Spanish–English bilingual children with speech sound disorders. International Journal of Speech-Language Pathology, 17(1), 26–40. DOI 10.3109/17549507.2014.898093.",
+          "url": "https://doi.org/10.3109/17549507.2014.898093"
+        },
+        {
+          "citation": "Irizarry-Pérez, C. D., Peña, E. D., Bedore, L. M., & Falcomata, T. S. (2024; online 2023). A cross-linguistic approach to treating speech sound disorders in bilingual children. Clinical Linguistics & Phonetics, 38(5), 433–452. DOI 10.1080/02699206.2023.2219368.",
+          "url": "https://doi.org/10.1080/02699206.2023.2219368"
+        }
+      ],
+      "strength": "Evidence: thin, from two studies of two children each"
+    },
+    {
+      "id": "dttc",
+      "name": "DTTC",
+      "full_name": "Dynamic Temporal and Tactile Cueing",
+      "area": "motor-speech",
+      "aliases": [
+        "Dynamic Temporal and Tactile Cueing"
+      ],
+      "modules": [
+        "CAS"
+      ],
+      "chip_areas": [
+        "pediatric-cas",
+        "pediatric-motor-speech"
+      ],
+      "propose": "yes",
+      "progress_kind": "accuracy",
+      "what_it_is": [
+        "In DTTC the clinician asks the child to \"look, listen, do what I do\", adding or fading auditory, visual and tactile cues as needed after each practice trial.",
+        "Practice moves along a hierarchy from simultaneous production to direct imitation to delayed imitation, starting at a reduced rate and moving to a regular rate at each level."
+      ],
+      "when_it_fits": [
+        "It was designed for children with severe childhood apraxia of speech, and ASHA says research shows young children with moderate–severe CAS benefit from it.",
+        "It is not intended for long-term use."
+      ],
+      "how_progress_is_judged": [
+        "In one study's protocol, a target was practised with varied prosody after 10–15 accurate productions at a normal rate without cues.",
+        "In that protocol, practice moved up a level once the target was accurate with varied prosody, and back to earlier levels when it was not accurate with cueing."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": "10–15 accurate productions at a normal rate without cues, then accurate with varied prosody, before the next level.",
+      "criterion_label": "Grigos et al. (2024)",
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Childhood Apraxia of Speech.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/childhood-apraxia-of-speech/"
+        },
+        {
+          "citation": "Strand, E. A. (2020). Dynamic Temporal and Tactile Cueing: A Treatment Strategy for Childhood Apraxia of Speech. American Journal of Speech-Language Pathology, 29(1), 30–48. DOI 10.1044/2019_AJSLP-19-0005.",
+          "url": "https://doi.org/10.1044/2019_AJSLP-19-0005"
+        },
+        {
+          "citation": "Grigos, M. I., Case, J., Lu, Y., & Lyu, Z. (2024). Dynamic Temporal and Tactile Cueing in Young Children With Childhood Apraxia of Speech: A Multiple Single-Case Design. Journal of Speech, Language, and Hearing Research, 67(4), 1042–1071. DOI 10.1044/2024_JSLHR-23-00415.",
+          "url": "https://doi.org/10.1044/2024_JSLHR-23-00415"
+        }
+      ],
+      "strength": "Evidence: thin, from a multiple single-case study of seven children"
+    },
+    {
+      "id": "rest",
+      "name": "ReST",
+      "full_name": "Rapid Syllable Transition Treatment",
+      "area": "motor-speech",
+      "aliases": [
+        "Rapid Syllable Transition Treatment",
+        "Rapid Syllable Transition"
+      ],
+      "modules": [
+        "CAS"
+      ],
+      "chip_areas": [
+        "pediatric-cas",
+        "pediatric-motor-speech"
+      ],
+      "propose": "yes",
+      "progress_kind": "mixed",
+      "what_it_is": [
+        "In ReST the child repeats varied sequences of nonsense syllables to train motor planning flexibility.",
+        "Intensive practice with multisyllabic pseudo-words works on sound accuracy, rapid and fluent transitions between sounds or syllables, and control of syllable stress."
+      ],
+      "when_it_fits": [
+        "ASHA says it tends to be used for children with mild–moderate childhood apraxia of speech.",
+        "One trial protocol took English-speaking children aged 4–12 years with suspected CAS and no comprehension difficulties or other developmental diagnoses."
+      ],
+      "how_progress_is_judged": [
+        "In the trial protocol, a session moves into the Practice component once any five pseudo-words are produced correctly.",
+        "In that protocol, therapy moves to the next level of difficulty when the child gets 80 or more of the 100 Practice productions correct in two consecutive sessions."
+      ],
+      "timing_default": "12 one-hour sessions, 4 a week for 3 weeks; level up at 80/100 in 2 sessions in a row",
+      "timing_source": "Murray, McCabe & Ballard trial protocol (cited on the card).",
+      "timing_label": "Murray, McCabe & Ballard trial protocol",
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Childhood Apraxia of Speech (Treatment, Motor Programming Approaches).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/childhood-apraxia-of-speech/"
+        },
+        {
+          "citation": "Murray, E., McCabe, P., & Ballard, K. J. (2012). A comparison of two treatments for childhood apraxia of speech: methods and treatment protocol for a parallel group randomised control trial. BMC Pediatrics, 12, 112. DOI 10.1186/1471-2431-12-112.",
+          "url": "https://doi.org/10.1186/1471-2431-12-112"
+        },
+        {
+          "citation": "Morgan, A. T., Murray, E., & Liégeois, F. J. (2018). Interventions for childhood apraxia of speech. Cochrane Database of Systematic Reviews, CD006278. DOI 10.1002/14651858.CD006278.pub3.",
+          "url": "https://doi.org/10.1002/14651858.CD006278.pub3"
+        }
+      ],
+      "strength": "Evidence: limited, only one randomised trial was identified"
+    },
+    {
+      "id": "integral-stimulation",
+      "name": "Integral stimulation",
+      "full_name": "Integral stimulation (as used in Dynamic Temporal and Tactile Cueing, DTTC)",
+      "area": "motor-speech",
+      "aliases": [],
+      "modules": [
+        "CAS"
+      ],
+      "chip_areas": [
+        "pediatric-cas",
+        "pediatric-motor-speech"
+      ],
+      "propose": "yes",
+      "progress_kind": "accuracy",
+      "what_it_is": [
+        "In integral stimulation the child watches, listens to and imitates the clinician's speech movements.",
+        "DTTC is a structured approach based on it, in which the clinician keeps adding or fading auditory, visual and tactile cues as needed after each practice trial."
+      ],
+      "when_it_fits": [
+        "ASHA says research shows young children with moderate–severe childhood apraxia of speech benefit from DTTC, and that it is not intended for long-term use.",
+        "DTTC is highly structured, involves a great deal of practice, and requires imitation and joint attention."
+      ],
+      "how_progress_is_judged": [
+        "In one study's protocol, rate moved from reduced towards normal as the child's productions became more accurate, and cues were added and faded according to the child's performance.",
+        "In that protocol, 10–15 accurate productions at a normal rate without cues led to practice with varied prosody, and accuracy there moved practice to the next level."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": "10–15 accurate productions at a normal rate without cues, then accurate with varied prosody, before the next level.",
+      "criterion_label": "Grigos et al. (2024)",
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Childhood Apraxia of Speech.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/childhood-apraxia-of-speech/"
+        },
+        {
+          "citation": "Grigos, M. I., Case, J., Lu, Y., & Lyu, Z. (2024). Dynamic Temporal and Tactile Cueing in Young Children With Childhood Apraxia of Speech: A Multiple Single-Case Design. Journal of Speech, Language, and Hearing Research, 67(4), 1042-1071. DOI 10.1044/2024_JSLHR-23-00415.",
+          "url": "https://doi.org/10.1044/2024_JSLHR-23-00415"
+        },
+        {
+          "citation": "Murray, E., McCabe, P., & Ballard, K. J. (2014). A Systematic Review of Treatment Outcomes for Children With Childhood Apraxia of Speech. American Journal of Speech-Language Pathology, 23(3), 486-504. DOI 10.1044/2014_AJSLP-13-0035.",
+          "url": "https://doi.org/10.1044/2014_AJSLP-13-0035"
+        }
+      ],
+      "strength": "Evidence: limited, with positive change in some young children in one study"
+    },
+    {
+      "id": "nuffield",
+      "name": "Nuffield",
+      "full_name": "Nuffield Dyspraxia Programme, Third Edition (NDP3)",
+      "area": "motor-speech",
+      "aliases": [
+        "Nuffield Dyspraxia Programme",
+        "NDP3"
+      ],
+      "modules": [
+        "CAS"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "accuracy",
+      "what_it_is": [
+        "NDP3 is a motor programming approach that focuses on speech output.",
+        "It aims to build accurate speech from phonemes and simple syllables up to multisyllabic words, sentences and connected speech, using cues, feedback, frequent practice and repetitive sequencing exercises."
+      ],
+      "when_it_fits": [
+        "ASHA says it is designed for children aged 3–7 years across the severity range, and can be modified for older and younger children.",
+        "One trial of NDP3 and ReST treated children aged 4–12 years with mild to severe childhood apraxia of speech."
+      ],
+      "how_progress_is_judged": [
+        "The programme expects mastery of foundation levels before harder speech patterns, with mastery defined as fluent, automatic and independent production.",
+        "In one trial protocol, an item leaves treatment at 90% accuracy over at least 12 trials with no model or cue, and five acquired items move treatment up a level."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": "90% accuracy over at least 12 trials without modelling or cueing; next level once 5 items are acquired.",
+      "criterion_label": "Murray et al. (2012)",
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Childhood Apraxia of Speech.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/childhood-apraxia-of-speech/"
+        },
+        {
+          "citation": "Murray, E., McCabe, P., & Ballard, K. J. (2015). A Randomized Controlled Trial for Children With Childhood Apraxia of Speech Comparing Rapid Syllable Transition Treatment and the Nuffield Dyspraxia Programme–Third Edition. Journal of Speech, Language, and Hearing Research, 58(3), 669–686. DOI 10.1044/2015_JSLHR-S-13-0179.",
+          "url": "https://doi.org/10.1044/2015_JSLHR-S-13-0179"
+        },
+        {
+          "citation": "Murray, E., McCabe, P., & Ballard, K. J. (2012). A comparison of two treatments for childhood apraxia of speech: methods and treatment protocol for a parallel group randomised control trial. BMC Pediatrics, 12, 112. DOI 10.1186/1471-2431-12-112.",
+          "url": "https://doi.org/10.1186/1471-2431-12-112"
+        }
+      ],
+      "strength": "Evidence: thin, with large treatment effects reported"
+    },
+    {
+      "id": "integrated-phonological-awareness",
+      "name": "Integrated phonological awareness",
+      "full_name": "Integrated phonological awareness intervention",
+      "area": "motor-speech",
+      "aliases": [
+        "Integrated phonological awareness intervention"
+      ],
+      "modules": [
+        "CAS"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "It is designed to improve a child's representation of the sound structure of spoken language.",
+        "Phoneme awareness tasks, combined with letter–sound knowledge, are built into speech sound production work."
+      ],
+      "when_it_fits": [
+        "One study used it with children aged 4–7 years with childhood apraxia of speech.",
+        "ASHA notes that speech sound production difficulties in kindergarten children have been associated with lower literacy outcomes, especially alongside language or phonological awareness difficulties."
+      ],
+      "how_progress_is_judged": [
+        "One study looked at change in speech, phonological awareness, letter knowledge, word decoding and spelling."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Speech Sound Disorders: Articulation and Phonology (Treatment, Integrated Phonological Awareness).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/"
+        },
+        {
+          "citation": "McNeill, B. C., Gillon, G. T., & Dodd, B. (2009). Effectiveness of an integrated phonological awareness approach for children with childhood apraxia of speech (CAS). Child Language Teaching and Therapy, 25(3), 341-366. DOI 10.1177/0265659009339823.",
+          "url": "https://doi.org/10.1177/0265659009339823"
+        },
+        {
+          "citation": "Murray, E., McCabe, P., & Ballard, K. J. (2014). A systematic review of treatment outcomes for children with childhood apraxia of speech. American Journal of Speech-Language Pathology, 23(3), 486-504. DOI 10.1044/2014_AJSLP-13-0035.",
+          "url": "https://doi.org/10.1044/2014_AJSLP-13-0035"
+        }
+      ],
+      "strength": "Evidence: thin, from a controlled single-subject study of twelve children"
+    },
+    {
+      "id": "rosenbek-continuum",
+      "name": "Rosenbek continuum",
+      "full_name": "Rosenbek et al. (1973) eight-step task continuum for apraxia of speech",
+      "area": "motor-speech",
+      "aliases": [
+        "Rosenbek eight-step continuum",
+        "Eight-step continuum",
+        "Rosenbek"
+      ],
+      "modules": [
+        "CAS"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "prompt_name": "Rosenbek eight-step continuum",
+      "prompt_scope": "acquired apraxia of speech in adults",
+      "progress_kind": "none",
+      "what_it_is": [
+        "It is an eight-step task continuum for adults with apraxia of speech, presented as a way to restore volitional-purposive communication.",
+        "A technique first described as part of it has the person listen to and watch the clinician produce the target, then join in simultaneously."
+      ],
+      "when_it_fits": [
+        "The original report sets out therapy principles for adults with apraxia of speech.",
+        "It shows the procedure through case histories of people with severe apraxia of speech and mild-to-moderate aphasia."
+      ],
+      "how_progress_is_judged": [
+        "The clinician eventually removes their model so that the person can practise the movements independently.",
+        "In one follow-up report, the complete programme was not needed for some of the people treated."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Acquired Apraxia of Speech.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/acquired-apraxia-of-speech/"
+        },
+        {
+          "citation": "Rosenbek, J. C., Lemme, M. L., Ahern, M. B., Harris, E. H., & Wertz, R. T. (1973). A treatment for apraxia of speech in adults. Journal of Speech and Hearing Disorders, 38(4), 462-472. DOI 10.1044/jshd.3804.462.",
+          "url": "https://doi.org/10.1044/jshd.3804.462"
+        },
+        {
+          "citation": "Deal, J. L., & Florance, C. L. (1978). Modification of the eight-step continuum for treatment of apraxia of speech in adults. Journal of Speech and Hearing Disorders, 43(1), 89-95. DOI 10.1044/jshd.4301.89.",
+          "url": "https://doi.org/10.1044/jshd.4301.89"
+        }
+      ],
+      "strength": "Evidence: thin, from three case histories and protocols from four people"
+    },
+    {
+      "id": "lsvt-loud-for-children",
+      "name": "LSVT LOUD for children",
+      "full_name": "Lee Silverman Voice Treatment LOUD (LSVT LOUD), as used with children",
+      "area": "motor-speech",
+      "aliases": [
+        "Paediatric-adapted LSVT-LOUD",
+        "Paediatric LSVT LOUD",
+        "Pediatric LSVT LOUD",
+        "LSVT LOUD (paediatric)"
+      ],
+      "modules": [
+        "DYS"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "time",
+      "what_it_is": [
+        "LSVT LOUD is an intensive approach that promotes a healthy increase in vocal loudness and has the scope to increase vocal fold adduction.",
+        "LSVT LOUD has been delivered by a certified speech-language pathologist or by certified LSVT clinicians."
+      ],
+      "when_it_fits": [
+        "It has been studied in children with dysarthria secondary to cerebral palsy, including spastic cerebral palsy.",
+        "A review says the studies mostly included children with cerebral palsy, and also children with Down syndrome."
+      ],
+      "how_progress_is_judged": [
+        "The LSVT LOUD protocol specifies 16 individual 60-minute sessions, four times a week over 4 weeks, and children in the studies reviewed received the total dose.",
+        "Two studies tested before treatment, straight after it, and at a follow-up 6 or 12 weeks later."
+      ],
+      "timing_default": "16 sessions of 60 minutes, 4 a week, over 4 weeks",
+      "timing_source": "Fox & Boliek (2012) and the studies reviewed with it.",
+      "timing_label": "Fox & Boliek (2012)",
+      "timing_notes": [],
+      "course": true,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "Fox, C. M., & Boliek, C. A. (2012). Intensive Voice Treatment (LSVT LOUD) for Children With Spastic Cerebral Palsy and Dysarthria. Journal of Speech, Language, and Hearing Research, 55(3), 930–945. DOI 10.1044/1092-4388(2011/10-0235).",
+          "url": "https://doi.org/10.1044/1092-4388(2011/10-0235)"
+        },
+        {
+          "citation": "Boliek, C. A., & Fox, C. M. (2017). Therapeutic effects of intensive voice treatment (LSVT LOUD) for children with spastic cerebral palsy and dysarthria: A phase I treatment validation study. International Journal of Speech-Language Pathology, 19(6), 601–615. DOI 10.1080/17549507.2016.1221451.",
+          "url": "https://doi.org/10.1080/17549507.2016.1221451"
+        },
+        {
+          "citation": "Papadopoulos, A., Voniati, L., Ziavra, N., & Tafiadis, D. (2024). The Effectiveness of Lee Silverman Voice Treatment (LSVT LOUD) on Children's Speech and Voice: A Scoping Review. Brain Sciences, 14(9), 937. DOI 10.3390/brainsci14090937.",
+          "url": "https://doi.org/10.3390/brainsci14090937"
+        }
+      ],
+      "strength": "Evidence: thin, with small samples making conclusions uncertain"
+    },
+    {
+      "id": "speechvive-principles",
+      "name": "SpeechVive",
+      "full_name": "SpeechVive (noise-cue device)",
+      "area": "motor-speech",
+      "aliases": [
+        "SpeechVive principles"
+      ],
+      "modules": [],
+      "chip_areas": [],
+      "propose": "only_if_named",
+      "progress_kind": "none",
+      "what_it_is": [
+        "SpeechVive is a device that plays multi-talker babble noise into one ear while the person speaks.",
+        "It uses this external noise cue to elicit louder speech."
+      ],
+      "when_it_fits": [
+        "It was studied in people with hypophonia secondary to Parkinson's disease."
+      ],
+      "how_progress_is_judged": [
+        "In one study, participants received 8 weeks of voice intervention following the standardised protocol for the approach.",
+        "In the treatment studies, change was measured as sound pressure level in decibels, compared with clinical controls, at mid-treatment and after treatment."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "Stathopoulos, E. T., Huber, J. E., Richardson, K., Kamphaus, J., DeCicco, D., Darling, M., Fulcher, K., & Sussman, J. E. (2014). Increased vocal intensity due to the Lombard effect in speakers with Parkinson's disease: Simultaneous laryngeal and respiratory strategies. Journal of Communication Disorders, 48, 1-17. DOI 10.1016/j.jcomdis.2013.12.001.",
+          "url": "https://doi.org/10.1016/j.jcomdis.2013.12.001"
+        },
+        {
+          "citation": "Richardson, K., Huber, J. E., Kiefer, B., Kane, C., & Snyder, S. (2022). Respiratory Responses to Two Voice Interventions for Parkinson's Disease. Journal of Speech, Language, and Hearing Research, 65(10), 3730-3748. DOI 10.1044/2022_JSLHR-22-00262.",
+          "url": "https://doi.org/10.1044/2022_JSLHR-22-00262"
+        },
+        {
+          "citation": "Richardson, K., Huber, J. E., Kiefer, B., & Snyder, S. (2022). Perception of Physical Demand, Mental Demand, and Performance: A Comparison of Two Voice Interventions for Parkinson's Disease. American Journal of Speech-Language Pathology, 31(5), 1963-1978. DOI 10.1044/2022_AJSLP-22-00026.",
+          "url": "https://doi.org/10.1044/2022_AJSLP-22-00026"
+        }
+      ],
+      "strength": "Evidence: thin, from small studies of people with Parkinson's disease"
+    },
+    {
+      "id": "rate-control",
+      "name": "Rate control",
+      "full_name": "Rate control therapy (rate control methods for dysarthria)",
+      "area": "motor-speech",
+      "aliases": [
+        "Rate control therapy"
+      ],
+      "modules": [
+        "DYS"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Rate control methods result in lower speech rates in speakers with dysarthria.",
+        "ASHA lists pacing strategies such as hand tapping, a pacing board or a metronome, delayed auditory feedback, and indirect strategies such as increased loudness or overarticulation."
+      ],
+      "when_it_fits": [
+        "ASHA's page covers acquired dysarthria in adults only, and says the choice of strategy depends on the cause, the dysarthria type and the affected subsystems.",
+        "One study found the effect on intelligibility did not depend on habitual speech rate or dysarthria type, and that degree of intelligibility may play a part."
+      ],
+      "how_progress_is_judged": [
+        "The studies judged change by speaking rate, articulation rate and intelligibility.",
+        "In one study, for most speakers the largest drop in speech rate did not come with the largest gain in intelligibility."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Dysarthria in Adults.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/dysarthria-in-adults/"
+        },
+        {
+          "citation": "Van Nuffelen, G., De Bodt, M., Vanderwegen, J., Van de Heyning, P., & Wuyts, F. (2010). Effect of rate control on speech production and intelligibility in dysarthria. Folia Phoniatrica et Logopaedica, 62(3), 110-119. DOI 10.1159/000287209.",
+          "url": "https://doi.org/10.1159/000287209"
+        },
+        {
+          "citation": "Van Nuffelen, G., De Bodt, M., Wuyts, F., & Van de Heyning, P. (2009). The effect of rate control on speech rate and intelligibility of dysarthric speech. Folia Phoniatrica et Logopaedica, 61(2), 69-75. DOI 10.1159/000208805.",
+          "url": "https://doi.org/10.1159/000208805"
+        }
+      ],
+      "strength": "Evidence: thin and mixed, some speakers gained intelligibility and rate control may also lower it"
+    },
+    {
+      "id": "ndbi",
+      "name": "NDBI",
+      "full_name": "Naturalistic Developmental Behavioral Interventions",
+      "area": "autism-aac",
+      "aliases": [
+        "Naturalistic Developmental Behavioral Interventions",
+        "Naturalistic developmental behavioural intervention"
+      ],
+      "modules": [
+        "AUT"
+      ],
+      "chip_areas": [
+        "autism-developmental",
+        "aac"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "NDBI covers autism interventions that have different names but common features and that merge applied behavioural and developmental science.",
+        "They are used in natural settings, share control between child and therapist, and use natural contingencies and a range of behavioural strategies to teach developmentally appropriate and prerequisite skills."
+      ],
+      "when_it_fits": [
+        "NDBI is a class of interventions for young children with autism.",
+        "Parents can use the strategies in their own settings, during activities such as meals, bath time and visiting a park."
+      ],
+      "how_progress_is_judged": [
+        "The research-based NDBIs give methods to track the child's progress, which may include trial-by-trial recording, interval recording, probes of specific behaviours and curriculum-based assessments.",
+        "The data should be linked to the child's goals and then used to adapt the intervention to the child and family."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Autism (ASHA Practice Portal, Clinical Topics), Treatment: Naturalistic Developmental Behavioral Interventions (NDBI).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/autism/"
+        },
+        {
+          "citation": "Schreibman, L., Dawson, G., Stahmer, A. C., Landa, R., Rogers, S. J., McGee, G. G., Kasari, C., Ingersoll, B., Kaiser, A. P., Bruinsma, Y., McNerney, E., Wetherby, A., & Halladay, A. (2015). Naturalistic Developmental Behavioral Interventions: Empirically Validated Treatments for Autism Spectrum Disorder. Journal of Autism and Developmental Disorders, 45(8), 2411–2428. DOI 10.1007/s10803-015-2407-8.",
+          "url": "https://doi.org/10.1007/s10803-015-2407-8"
+        },
+        {
+          "citation": "Tiede, G., & Walton, K. M. (2019). Meta-analysis of naturalistic developmental behavioral interventions for young children with autism spectrum disorder. Autism, 23(8), 2080–2095. DOI 10.1177/1362361319836371.",
+          "url": "https://doi.org/10.1177/1362361319836371"
+        }
+      ],
+      "strength": "Evidence: moderate, with evidence of publication and reporting bias for language outcomes"
+    },
+    {
+      "id": "aided-language-modelling",
+      "name": "Aided language modelling",
+      "full_name": "Aided language modelling (also called augmented input, aided language stimulation, natural aided language, aided AAC modelling)",
+      "area": "autism-aac",
+      "aliases": [
+        "Aided language modeling",
+        "Aided language stimulation",
+        "Aided language input"
+      ],
+      "modules": [
+        "AAC"
+      ],
+      "chip_areas": [
+        "autism-developmental",
+        "aac"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "The communication partner gives spoken words together with AAC symbols during communication tasks, for example pointing to the symbols while talking.",
+        "It rests on the idea that language input gives a model for language development."
+      ],
+      "when_it_fits": [
+        "ASHA says it can lead to increased symbol comprehension in young AAC users and in users with severe cognitive or intellectual disabilities.",
+        "ASHA adds that it can be effective for people of many different ages, disabilities and language skills."
+      ],
+      "how_progress_is_judged": [
+        "In one review of studies, outcomes covered both comprehension and expression, and expression outcomes were reported more often."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Augmentative and Alternative Communication (AAC), Treatment, augmented input.",
+          "url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+        },
+        {
+          "citation": "O'Neill, T., Light, J., & Pope, L. (2018). Effects of Interventions That Include Aided Augmentative and Alternative Communication Input on the Communication of Individuals With Complex Communication Needs: A Meta-Analysis. Journal of Speech, Language, and Hearing Research, 61(7), 1743-1765. DOI 10.1044/2018_JSLHR-L-17-0132.",
+          "url": "https://doi.org/10.1044/2018_JSLHR-L-17-0132"
+        },
+        {
+          "citation": "Biggs, E. E., Carter, E. W., & Gilson, C. B. (2018). Systematic Review of Interventions Involving Aided AAC Modeling for Children With Complex Communication Needs. American Journal on Intellectual and Developmental Disabilities, 123(5), 443-473. DOI 10.1352/1944-7558-123.5.443.",
+          "url": "https://doi.org/10.1352/1944-7558-123.5.443"
+        }
+      ],
+      "strength": "Evidence: mostly single-case studies, pooled in one meta-analysis"
+    },
+    {
+      "id": "pecs",
+      "name": "PECS",
+      "full_name": "Picture Exchange Communication System",
+      "area": "autism-aac",
+      "aliases": [
+        "Picture Exchange Communication System"
+      ],
+      "modules": [
+        "AAC"
+      ],
+      "chip_areas": [
+        "autism-developmental",
+        "aac"
+      ],
+      "propose": "yes",
+      "progress_kind": "accuracy",
+      "what_it_is": [
+        "PECS is a low-tech AAC programme that aims to shape a child's expressive communication using prompting and reinforcement.",
+        "Training has six phases in order, including exchanging single pictures for wanted items and using pictures to answer questions to introduce commenting."
+      ],
+      "when_it_fits": [
+        "ASHA describes it as a programme for people with autism and other developmental disabilities.",
+        "The user needs to accept a communication board or book and be able to carry it."
+      ],
+      "how_progress_is_judged": [
+        "In the studies reviewed, mastery of a phase was generally defined as 80% correct symbol exchanges for two or three sessions, with extra requirements in some studies.",
+        "Definitions of mastery were unclear, so these findings should be read with caution."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": "80% correct symbol exchanges for 2 to 3 sessions, for each phase.",
+      "criterion_label": "Forbes et al. (2024)",
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Augmentative and Alternative Communication.",
+          "url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+        },
+        {
+          "citation": "Forbes, H. J., Travers, J. C., & Vickers Johnson, J. (2024). A systematic review of acquisition and mastery of skills taught using the Picture Exchange Communication System. Augmentative and Alternative Communication, 40(2), 100-114. DOI 10.1080/07434618.2024.2302154.",
+          "url": "https://doi.org/10.1080/07434618.2024.2302154"
+        },
+        {
+          "citation": "Flippin, M., Reszka, S., & Watson, L. R. (2010). Effectiveness of the Picture Exchange Communication System (PECS) on communication and speech for children with autism spectrum disorders: A meta-analysis. American Journal of Speech-Language Pathology, 19(2), 178-195. DOI 10.1044/1058-0360(2010/09-0022).",
+          "url": "https://doi.org/10.1044/1058-0360(2010/09-0022)"
+        }
+      ],
+      "strength": "Evidence: limited and mixed; one review calls it promising but not yet established for communication in children with autism aged 1 to 11"
+    },
+    {
+      "id": "parent-coaching",
+      "name": "Parent coaching",
+      "full_name": "Parent coaching (caregiver-mediated / parent-mediated intervention)",
+      "area": "autism-aac",
+      "aliases": [
+        "Caregiver coaching"
+      ],
+      "modules": [
+        "AUT",
+        "AAC"
+      ],
+      "chip_areas": [
+        "autism-developmental",
+        "aac"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "The SLP trains and coaches the caregiver to use strategies that support communication or social interaction in natural settings.",
+        "Coaching can include direct teaching, guided practice, reflection and feedback."
+      ],
+      "when_it_fits": [
+        "One review of trials covered parent-mediated interventions for children with autism aged 1 to 6 years.",
+        "For partner instruction with people who use AAC, more evidence is available for those under 12, most with autism or intellectual or developmental disability."
+      ],
+      "how_progress_is_judged": [
+        "One review of trials measured outcomes in autism symptom severity, socialisation, communication-language and cognition.",
+        "In that review, outcomes did not differ significantly by dose of treatment."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Autism and Autism Spectrum Disorder (sections: Caregiver-Mediated or Relationship-Based Interventions; Service Delivery: Provider, Dosage).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/autism/"
+        },
+        {
+          "citation": "Nevill, R. E., Lecavalier, L., & Stratis, E. A. (2018). Meta-analysis of parent-mediated interventions for young children with autism spectrum disorder. Autism, 22(2), 84-98. DOI 10.1177/1362361316677838.",
+          "url": "https://doi.org/10.1177/1362361316677838"
+        },
+        {
+          "citation": "Kent-Walsh, J., Murza, K. A., Malani, M. D., & Binger, C. (2015). Effects of communication partner instruction on the communication of individuals using AAC: A meta-analysis. Augmentative and Alternative Communication, 31(4), 271-284. DOI 10.3109/07434618.2015.1052153.",
+          "url": "https://doi.org/10.3109/07434618.2015.1052153"
+        }
+      ],
+      "strength": "Evidence: rated moderate to very low in quality for autism; single-case studies for AAC"
+    },
+    {
+      "id": "project-impact",
+      "name": "Project ImPACT",
+      "full_name": "Project ImPACT (Improving Parents as Communication Teachers)",
+      "area": "autism-aac",
+      "aliases": [
+        "ImPACT"
+      ],
+      "modules": [
+        "AUT"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Project ImPACT is a parent-mediated social communication intervention for young children with autism.",
+        "One trial describes it as a parent-mediated NDBI."
+      ],
+      "when_it_fits": [
+        "It has been studied with young autistic children and their primary caregivers, and with preschoolers with autism and their mothers.",
+        "A toddler version for children with or at risk for autism was delivered by community early interventionists in one pilot."
+      ],
+      "how_progress_is_judged": [
+        "One study looked at parents' use of the strategies and the child's spontaneous language within sessions, and found a significant association between the two.",
+        "One trial assessed children's expressive language at intake and at a 9-month follow-up using standardised measures."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "Ingersoll, B., & Wainer, A. (2013). Initial efficacy of Project ImPACT: A parent-mediated social communication intervention for young children with ASD. Journal of Autism and Developmental Disorders, 43(12), 2943-2952. DOI 10.1007/s10803-013-1840-9.",
+          "url": "https://doi.org/10.1007/s10803-013-1840-9"
+        },
+        {
+          "citation": "Ingersoll, B., Frost, K. M., Straiton, D., Ramos, A. P., & Casagrande, K. (2024). Telehealth coaching in Project ImPACT indirectly affects children's expressive language ability through parent intervention strategy use and child intentional communication: An RCT. Autism Research, 17(10), 2177-2187. DOI 10.1002/aur.3230.",
+          "url": "https://doi.org/10.1002/aur.3230"
+        },
+        {
+          "citation": "Stahmer, A. C., Rieth, S. R., Dickson, K. S., Feder, J., Burgeson, M., Searcy, K., & Brookman-Frazee, L. (2020). Project ImPACT for Toddlers: Pilot outcomes of a community adaptation of an intervention for autism risk. Autism, 24(3), 617-632. DOI 10.1177/1362361319878080.",
+          "url": "https://doi.org/10.1177/1362361319878080"
+        }
+      ],
+      "strength": "Evidence: modest, and one trial found no total effect of group on child outcomes"
+    },
+    {
+      "id": "emt",
+      "name": "EMT",
+      "full_name": "Enhanced Milieu Teaching",
+      "area": "autism-aac",
+      "aliases": [
+        "Enhanced Milieu Teaching"
+      ],
+      "modules": [
+        "AUT"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "EMT is a naturalistic intervention that supports the language development of children with emerging language.",
+        "In one study, caregivers were taught four EMT strategies: matched turns, expansions, time delays and milieu teaching prompts."
+      ],
+      "when_it_fits": [
+        "It is described for children with emerging language, and one caregiver study involved children aged 24 to 42 months with language impairment.",
+        "ASHA lists EMT among examples of treatment techniques."
+      ],
+      "how_progress_is_judged": [
+        "One caregiver study measured the caregiver's use of each EMT strategy and the child's use of communication targets.",
+        "In that study, carry-over of strategy use to the home was limited, which the authors took to show that teaching across routines is needed for the best outcomes."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Autism and Autism Spectrum Disorder (Treatment: Speech and Language Interventions, Augmentative and Alternative Communication).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/autism/"
+        },
+        {
+          "citation": "Kang, V. Y., Kim, S., Gregori, E. V., Maggin, D. M., Chow, J. C., & Zhao, H. (2025). Systematic Review and Meta-Analysis of Enhanced Milieu Teaching. Journal of Speech, Language, and Hearing Research, 68(1), 259-281. DOI 10.1044/2024_JSLHR-24-00260.",
+          "url": "https://doi.org/10.1044/2024_JSLHR-24-00260"
+        },
+        {
+          "citation": "Roberts, M. Y., Kaiser, A. P., Wolfe, C. E., Bryant, J. D., & Spidalieri, A. M. (2014). Effects of the Teach-Model-Coach-Review Instructional Approach on Caregiver Use of Language Support Strategies and Children's Expressive Language Skills. Journal of Speech, Language, and Hearing Research, 57(5), 1851-1869. DOI 10.1044/2014_JSLHR-L-13-0113.",
+          "url": "https://doi.org/10.1044/2014_JSLHR-L-13-0113"
+        }
+      ],
+      "strength": "Evidence: one meta-analysis of single-case and group studies, most with low risk of bias"
+    },
+    {
+      "id": "hanen",
+      "name": "Hanen",
+      "full_name": "Hanen Centre caregiver programmes (chiefly It Takes Two to Talk and More Than Words)",
+      "area": "autism-aac",
+      "aliases": [
+        "Hanen programme",
+        "Hanen program"
+      ],
+      "modules": [
+        "AUT"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Clinicians have used Hanen programmes to help caregivers of young children with communication needs learn ways to respond in everyday interactions and use child-oriented strategies that promote interaction and language.",
+        "In one review, most studies were about two programmes, It Takes Two to Talk and More Than Words."
+      ],
+      "when_it_fits": [
+        "The programmes are for young children with speech, language and communication needs, and work through their caregivers.",
+        "One trial of More Than Words involved children with a mean age of 20 months who met criteria for autism spectrum disorders."
+      ],
+      "how_progress_is_judged": [
+        "Studies in one review reported on dyad interactions, on child language, behaviour and autism, and on caregiver perceptions, stress and self-efficacy.",
+        "One trial of More Than Words measured children's communication and parental responsivity before group assignment and at 5 and 9 months after enrolment."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Autism and Autism Spectrum Disorder (Treatment: Caregiver-Mediated or Relationship-Based Interventions).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/autism/"
+        },
+        {
+          "citation": "Carter, A. S., Messinger, D. S., Stone, W. L., Celimli, S., Nahmias, A. S., & Yoder, P. (2011). A randomized controlled trial of Hanen's 'More Than Words' in toddlers with early autism symptoms. Journal of Child Psychology and Psychiatry, 52(7), 741–752. DOI 10.1111/j.1469-7610.2011.02395.x.",
+          "url": "https://doi.org/10.1111/j.1469-7610.2011.02395.x"
+        },
+        {
+          "citation": "Bartlett, S., & McLeod, S. (2026). Caregiver-Implemented Hanen Programs: A Narrative Review. American Journal of Speech-Language Pathology, 35(3), 1322–1359. DOI 10.1044/2025_AJSLP-25-00101.",
+          "url": "https://doi.org/10.1044/2025_AJSLP-25-00101"
+        }
+      ],
+      "strength": "Evidence: mixed, with few studies rated as high quality"
+    },
+    {
+      "id": "presume-competence",
+      "name": "Presume competence",
+      "full_name": "Presumed competence",
+      "area": "autism-aac",
+      "aliases": [
+        "Presume-competence framing",
+        "Presuming competence"
+      ],
+      "modules": [
+        "AAC"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "One study treats it as presuming a student can learn the grade-level curriculum, and notes that judgements about competence influence goals, service location and class placement.",
+        "The criterion of the least dangerous assumption holds that, without conclusive data, educational decisions should rest on assumptions that, if wrong, do least harm to students' chances of adult independence."
+      ],
+      "when_it_fits": [
+        "ASHA says all individuals are candidates for AAC intervention if their communication abilities do not meet their communication needs, and that AAC intervention has no prerequisites.",
+        "The least dangerous assumption was illustrated with students with autism, and presumed competence was studied in the education of students with intellectual and developmental disabilities."
+      ],
+      "how_progress_is_judged": [
+        "One study judged change by analysing students' individualised education programmes and averaging team reports of time spent in general education classes."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Augmentative and Alternative Communication (AAC).",
+          "url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+        },
+        {
+          "citation": "Donnellan, A. M. (1984). The criterion of the least dangerous assumption. Behavioral Disorders, 9(2), 141-150. DOI 10.1177/019874298400900201.",
+          "url": "https://doi.org/10.1177/019874298400900201"
+        },
+        {
+          "citation": "Jorgensen, C. M., McSheehan, M., & Sonnenmeier, R. M. (2007). Presumed competence reflected in the educational programs of students with IDD before and after the Beyond Access professional development intervention. Journal of Intellectual & Developmental Disability, 32(4), 248-262. DOI 10.1080/13668250701704238.",
+          "url": "https://doi.org/10.1080/13668250701704238"
+        }
+      ],
+      "strength": "Evidence: thin, including a study of training for five educational teams"
+    },
+    {
+      "id": "communicative-competence-light",
+      "name": "Communicative competence (Light)",
+      "full_name": "Light's model of communicative competence for individuals who use augmentative and alternative communication (AAC)",
+      "area": "autism-aac",
+      "aliases": [
+        "Light's communicative competence domains",
+        "Light's communicative competence",
+        "Communicative competence"
+      ],
+      "modules": [
+        "AAC"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "The model defines communicative competence for people who need AAC as a dynamic interpersonal construct, based on functional and adequate communication and sufficient knowledge, judgement and skills.",
+        "ASHA lists five competencies for AAC users: linguistic, operational, strategic, social and psychosocial."
+      ],
+      "when_it_fits": [
+        "ASHA says AAC interventions support people with complex communication needs in developing, rebuilding or sustaining communicative competence.",
+        "Once an AAC system is chosen, intervention first focuses on training the person and their family or caregivers to use it, which is operational competence."
+      ],
+      "how_progress_is_judged": [
+        "ASHA describes AAC intervention as needing ongoing shared decision making and training, with changes to the AAC system as communication needs change over time."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Augmentative and Alternative Communication (AAC), section 'Communicative Competence'.",
+          "url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+        },
+        {
+          "citation": "Light, J., & McNaughton, D. (2014). Communicative competence for individuals who require augmentative and alternative communication: A new definition for a new era of communication? Augmentative and Alternative Communication, 30(1), 1-18. DOI 10.3109/07434618.2014.885080.",
+          "url": "https://doi.org/10.3109/07434618.2014.885080"
+        },
+        {
+          "citation": "Light, J. (1989). Toward a definition of communicative competence for individuals using augmentative and alternative communication systems. Augmentative and Alternative Communication, 5(2), 137-144. DOI 10.1080/07434618912331275126.",
+          "url": "https://doi.org/10.1080/07434618912331275126"
+        }
+      ],
+      "strength": "Evidence: a definition, reviewed and revisited in a later paper and used by ASHA"
+    },
+    {
+      "id": "focused-stimulation",
+      "name": "Focused stimulation",
+      "full_name": "Focused stimulation",
+      "area": "pediatric-language",
+      "aliases": [],
+      "modules": [],
+      "chip_areas": [
+        "pediatric-language"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "The clinician produces the child's target forms many times in meaningful, functional contexts.",
+        "The contexts are designed to motivate the child to produce the target, but the child is at no time asked to respond."
+      ],
+      "when_it_fits": [
+        "Studied with late-talking toddlers with expressive vocabulary delays, with parents trained to deliver it.",
+        "Also used within treatment packages for children aged 3;8 to 5;10 with marked delays in grammatical development."
+      ],
+      "how_progress_is_judged": [
+        "In one study with toddlers, change was seen in target words used in naturalistic probes, words used in free play and vocabulary size by parent report.",
+        "One source says that when parents take a large role, the child's progress should be monitored carefully and the programme adjusted whenever gains are smaller than expected."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Spoken Language Disorders (Treatment Options: Language Interventions, Hybrid).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/"
+        },
+        {
+          "citation": "Girolametto, L., Pearce, P. S., & Weitzman, E. (1996). Interactive focused stimulation for toddlers with expressive vocabulary delays. Journal of Speech and Hearing Research, 39(6), 1274–1283. DOI 10.1044/jshr.3906.1274.",
+          "url": "https://doi.org/10.1044/jshr.3906.1274"
+        },
+        {
+          "citation": "Fey, M. E., Cleave, P. L., Long, S. H., & Hughes, D. L. (1993). Two approaches to the facilitation of grammar in children with language impairment: An experimental evaluation. Journal of Speech and Hearing Research, 36(1), 141–157. DOI 10.1044/jshr.3601.141.",
+          "url": "https://doi.org/10.1044/jshr.3601.141"
+        }
+      ],
+      "strength": "Evidence: thin, from two studies, one with 25 mothers and their toddlers and one with 30 children"
+    },
+    {
+      "id": "milieu-teaching",
+      "name": "Milieu teaching",
+      "full_name": "Milieu teaching (incidental teaching; enhanced milieu teaching)",
+      "area": "pediatric-language",
+      "aliases": [
+        "Milieu"
+      ],
+      "modules": [],
+      "chip_areas": [
+        "pediatric-language"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "ASHA describes milieu therapy as a range of methods, incidental teaching among them, built into the child's natural environment and everyday activities rather than only therapy time.",
+        "ASHA says the clinician offers naturally occurring teaching opportunities based on the child's interests, follows the child's lead and reinforces communication attempts as they get closer to the target."
+      ],
+      "when_it_fits": [
+        "Enhanced milieu teaching is described as a naturalistic intervention that supports the language development of children with emerging language.",
+        "Incidental teaching was studied with preschool children during free play."
+      ],
+      "how_progress_is_judged": [
+        "In one preschool study, the outcome was the children's unprompted use of compound sentences, in daily samples of spontaneous speech recorded during free play."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Spoken Language Disorders (Treatment: Behavioral Interventions and Techniques).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/"
+        },
+        {
+          "citation": "Hart, B., & Risley, T. R. (1975). Incidental teaching of language in the preschool. Journal of Applied Behavior Analysis, 8(4), 411–420. DOI 10.1901/jaba.1975.8-411.",
+          "url": "https://doi.org/10.1901/jaba.1975.8-411"
+        },
+        {
+          "citation": "Kang, V. Y., Kim, S., Gregori, E. V., Maggin, D. M., Chow, J. C., & Zhao, H. (2025). Systematic review and meta-analysis of enhanced milieu teaching. Journal of Speech, Language, and Hearing Research, 68(1), 259–281. DOI 10.1044/2024_jslhr-24-00260.",
+          "url": "https://doi.org/10.1044/2024_jslhr-24-00260"
+        }
+      ],
+      "strength": "Evidence: a review of enhanced milieu teaching, and one study of 11 preschool children"
+    },
+    {
+      "id": "parent-implemented",
+      "name": "Parent-implemented",
+      "full_name": "Parent-implemented (caregiver-implemented) language intervention",
+      "area": "pediatric-language",
+      "aliases": [
+        "Parent-implemented intervention",
+        "Parent-implemented language intervention",
+        "Caregiver-implemented"
+      ],
+      "modules": [],
+      "chip_areas": [
+        "pediatric-language"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "In one trial, caregivers and children attended sessions in which caregivers were taught to implement the intervention.",
+        "ASHA describes an indirect route in which the SLP typically gives parents and caregivers ideas and sample activities, monitors the child regularly and consults with them as needed."
+      ],
+      "when_it_fits": [
+        "Studied with children aged 18 to 60 months with primary and secondary language impairments.",
+        "One trial included toddlers aged 24 to 42 months with language scores at least 1.33 SDs below the normative mean and no other developmental delays."
+      ],
+      "how_progress_is_judged": [
+        "One trial's primary outcome was a broad-based language measure, the Preschool Language Scale, Fourth Edition.",
+        "ASHA says dosage depends a great deal on the needs of the child and family: some need more frequent contact, and others prefer longer intervals to use the strategies."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Late Language Emergence.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/late-language-emergence/"
+        },
+        {
+          "citation": "Roberts, M. Y., & Kaiser, A. P. (2011). The effectiveness of parent-implemented language interventions: A meta-analysis. American Journal of Speech-Language Pathology, 20(3), 180-199. DOI 10.1044/1058-0360(2011/10-0055).",
+          "url": "https://doi.org/10.1044/1058-0360(2011/10-0055)"
+        },
+        {
+          "citation": "Roberts, M. Y., & Kaiser, A. P. (2015). Early intervention for toddlers with language delays: A randomized controlled trial. Pediatrics, 135(4), 686-693. DOI 10.1542/peds.2014-2134.",
+          "url": "https://doi.org/10.1542/peds.2014-2134"
+        }
+      ],
+      "strength": "Evidence: limited, with effects that varied by outcome measure and comparison group"
+    },
+    {
+      "id": "vnest",
+      "name": "VNeST",
+      "full_name": "Verb Network Strengthening Treatment",
+      "area": "aphasia",
+      "aliases": [
+        "Verb Network Strengthening Treatment"
+      ],
+      "modules": [
+        "ALD"
+      ],
+      "chip_areas": [
+        "adult-language-cognitive"
+      ],
+      "propose": "yes",
+      "progress_kind": "accuracy",
+      "what_it_is": [
+        "A semantic treatment that aims to improve retrieval of content words in sentences by working on verbs and their thematic roles.",
+        "The person is given a verb and retrieves the doers and receivers of that action, such as chef and sugar for 'measure'."
+      ],
+      "when_it_fits": [
+        "In one study, people had aphasia after a single left-hemisphere stroke and found nouns and verbs hard to retrieve.",
+        "Preliminary results indicate it may help people with moderate aphasia carry gains from single-word naming into connected speech."
+      ],
+      "how_progress_is_judged": [
+        "In one study, treatment ended when the person produced at least 24 of 30 possible agent–patient pairs (80%) in one week during step 1.",
+        "At least 3 words are required before moving to the next step, and a person who cannot produce 3 picks the fitting words from written cards."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": "At least 24 of 30 agent–patient pairs (80%) in one week, at step 1.",
+      "criterion_label": "Edmonds et al. (2009)",
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Aphasia (Treatment — Treatment Techniques — Expressive Language Treatments).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/aphasia/"
+        },
+        {
+          "citation": "Edmonds, L. A., Nadeau, S. E., & Kiran, S. (2009). Effect of Verb Network Strengthening Treatment (VNeST) on lexical retrieval of content words in sentences in persons with aphasia. Aphasiology, 23(3), 402–424. DOI 10.1080/02687030802291339.",
+          "url": "https://doi.org/10.1080/02687030802291339"
+        },
+        {
+          "citation": "Edmonds, L. A., Mammino, K., & Ojeda, J. (2014). Effect of Verb Network Strengthening Treatment (VNeST) in persons with aphasia: Extension and replication of previous findings. American Journal of Speech-Language Pathology, 23(2), S312–S329. DOI 10.1044/2014_AJSLP-13-0098.",
+          "url": "https://doi.org/10.1044/2014_AJSLP-13-0098"
+        }
+      ],
+      "strength": "Evidence: thin, from studies of 4 and 11 people"
+    },
+    {
+      "id": "sfa",
+      "name": "SFA",
+      "full_name": "Semantic Feature Analysis",
+      "area": "aphasia",
+      "aliases": [
+        "Semantic Feature Analysis"
+      ],
+      "modules": [
+        "ALD"
+      ],
+      "chip_areas": [
+        "adult-language-cognitive"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "The person with aphasia identifies important semantic features of a word that is difficult to retrieve, prompted by questions such as 'What is it used for?'",
+        "It is thought to make the word more likely to be retrieved by activating the semantic network linked to it."
+      ],
+      "when_it_fits": [
+        "For people with aphasia who find a target word difficult to retrieve.",
+        "Studies have used it for naming nouns, naming verbs and connected speech, in groups, and in multilingual studies."
+      ],
+      "how_progress_is_judged": [
+        "In the studies reviewed, change was reported as naming of trained items.",
+        "One study also measured naming of untreated pictures and connected speech, and saw no carry-over to connected speech on its measures."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Aphasia (Clinical Topics), Treatment section, Expressive Language Treatments.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/aphasia/"
+        },
+        {
+          "citation": "Boyle, M., & Coelho, C. A. (1995). Application of Semantic Feature Analysis as a Treatment for Aphasic Dysnomia. American Journal of Speech-Language Pathology, 4(4), 94-98. DOI 10.1044/1058-0360.0404.94.",
+          "url": "https://doi.org/10.1044/1058-0360.0404.94"
+        },
+        {
+          "citation": "Efstratiadou, E. A., Papathanasiou, I., Holland, R., Archonti, A., & Hilari, K. (2018). A Systematic Review of Semantic Feature Analysis Therapy Studies for Aphasia. Journal of Speech, Language, and Hearing Research, 61(5), 1261-1278. DOI 10.1044/2018_JSLHR-L-16-0330.",
+          "url": "https://doi.org/10.1044/2018_JSLHR-L-16-0330"
+        }
+      ],
+      "strength": "Evidence: 21 reviewed studies reporting on 55 people; effect sizes indicated a small treatment effect"
+    },
+    {
+      "id": "mit",
+      "name": "MIT",
+      "full_name": "Melodic Intonation Therapy",
+      "area": "aphasia",
+      "aliases": [
+        "Melodic Intonation Therapy"
+      ],
+      "modules": [
+        "ALD"
+      ],
+      "chip_areas": [
+        "adult-language-cognitive"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "A therapy programme that uses pitch, rhythm and stress to improve expressive language.",
+        "Phrases are intoned on two pitches while the person's left hand is tapped once per syllable, and reliance on intonation is gradually reduced."
+      ],
+      "when_it_fits": [
+        "ASHA says it is often used with people who have severe nonfluent expressive language difficulties and relatively intact receptive language.",
+        "One source describes people with Broca's aphasia as ideal candidates."
+      ],
+      "how_progress_is_judged": [
+        "The programme begins with intoning in unison with the clinician and moves to more independent production, such as answering questions.",
+        "The last level, where the person learns to drop the musical parts from speech, is introduced once overt intoned speech is mastered."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Aphasia (Treatment — Expressive Language Treatments).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/aphasia/"
+        },
+        {
+          "citation": "Norton, A., Zipse, L., Marchina, S., & Schlaug, G. (2009). Melodic intonation therapy: Shared insights on how it is done and why it might help. Annals of the New York Academy of Sciences, 1169(1), 431–436. DOI 10.1111/j.1749-6632.2009.04859.x.",
+          "url": "https://doi.org/10.1111/j.1749-6632.2009.04859.x"
+        },
+        {
+          "citation": "Zumbansen, A., Peretz, I., & Hébert, S. (2014). Melodic intonation therapy: Back to basics for future research. Frontiers in Neurology, 5, 7. DOI 10.3389/fneur.2014.00007.",
+          "url": "https://doi.org/10.3389/fneur.2014.00007"
+        }
+      ],
+      "strength": "Evidence: one source argues that many programmes covered in systematic reviews of MIT's efficacy do not match MIT's goal and rationale"
+    },
+    {
+      "id": "response-elaboration-training",
+      "name": "Response elaboration training",
+      "full_name": "Response Elaboration Training (RET)",
+      "area": "aphasia",
+      "aliases": [
+        "RET"
+      ],
+      "modules": [
+        "ALD"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "A treatment designed to improve spoken language by increasing the number of content words a person with aphasia produces.",
+        "The person responds to a prompt such as a picture, and the clinician shapes and models the response, then gives a wh- cue to draw out a fuller one."
+      ],
+      "when_it_fits": [
+        "ASHA describes it within its guidance on acquired aphasia in adults.",
+        "A modified version, applied to procedural discourse and personal recounts, was studied with speakers with chronic aphasia of mild to mild-moderate severity."
+      ],
+      "how_progress_is_judged": [
+        "Studies measured change as accurate content production in response to pictures, and one study of the modified version counted correct information units.",
+        "Published benchmarks for small, medium and large effects let a clinician compare one person's performance with that of other people with aphasia."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Aphasia (Treatment section).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/aphasia/"
+        },
+        {
+          "citation": "Bunker, L. D., Nessler, C., & Wambaugh, J. L. (2019). Effect Size Benchmarks for Response Elaboration Training: A Meta-Analysis. American Journal of Speech-Language Pathology, 28(1S), 247-258. DOI 10.1044/2018_AJSLP-17-0152.",
+          "url": "https://doi.org/10.1044/2018_AJSLP-17-0152"
+        },
+        {
+          "citation": "Wambaugh, J. L., Nessler, C., & Wright, S. (2013). Modified Response Elaboration Training: Application to Procedural Discourse and Personal Recounts. American Journal of Speech-Language Pathology, 22(2), S409-S425. DOI 10.1044/1058-0360(2013/12-0063).",
+          "url": "https://doi.org/10.1044/1058-0360(2013/12-0063)"
+        }
+      ],
+      "strength": "Evidence: thin, from single-case studies covering 26 people with aphasia"
+    },
+    {
+      "id": "script-training",
+      "name": "Script training",
+      "full_name": "Script training (for aphasia)",
+      "area": "aphasia",
+      "aliases": [
+        "Script therapy"
+      ],
+      "modules": [
+        "ALD"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "mixed",
+      "what_it_is": [
+        "A functional approach that uses script knowledge, the sequence of events in an activity, to support taking part in personally relevant activities.",
+        "The clinician and the person with aphasia develop a monologue or dialogue about an activity of interest and practise it intensely until it becomes automatic and effortless."
+      ],
+      "when_it_fits": [
+        "It was studied in people with chronic aphasia after stroke.",
+        "In one trial, script complexity was set by how severe the aphasia was."
+      ],
+      "how_progress_is_judged": [
+        "ASHA describes practising a script intensely until saying it becomes automatic and effortless.",
+        "One study trained each script for 3 weeks and tracked accuracy, grammatical productivity, speaking rate and articulatory fluency."
+      ],
+      "timing_default": "3 weeks per script, 3 sessions a week",
+      "timing_source": "Goldberg, Haley & Jacks (2012). Cherney et al. (2026) used 10 one-hour sessions.",
+      "timing_label": "Goldberg, Haley & Jacks (2012)",
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Aphasia (Treatment: Script Training).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/aphasia/"
+        },
+        {
+          "citation": "Goldberg, S., Haley, K. L., & Jacks, A. (2012). Script training and generalization for people with aphasia. American Journal of Speech-Language Pathology, 21(3), 222-238. DOI 10.1044/1058-0360(2012/11-0056).",
+          "url": "https://doi.org/10.1044/1058-0360(2012/11-0056)"
+        },
+        {
+          "citation": "Cherney, L. R., Kinsey, L. E., Blaze, E. E., Gray, E. L., Kwasny, M. J., & Van Vuuren, S. (2026). Dose considerations and generalization following script training for poststroke aphasia: A randomized factorial clinical trial. Journal of Speech, Language, and Hearing Research, 69(10), 4567-4586. DOI 10.1044/2026_JSLHR-26-00120.",
+          "url": "https://doi.org/10.1044/2026_JSLHR-26-00120"
+        }
+      ],
+      "strength": "Evidence: modest, from a two-person study and an 85-person trial"
+    },
+    {
+      "id": "supported-conversation-sca",
+      "name": "Supported conversation (SCA)",
+      "full_name": "Supported Conversation for Adults with Aphasia (SCA)",
+      "area": "aphasia",
+      "aliases": [
+        "Supported conversation",
+        "SCA",
+        "Supported Conversation for Adults with Aphasia"
+      ],
+      "modules": [
+        "ALD"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "An approach to aphasia rehabilitation that emphasises multimodal communication, partner training and opportunities for social interaction.",
+        "It rests on the idea that a skilled conversation partner can reveal the inherent competence of a person with aphasia."
+      ],
+      "when_it_fits": [
+        "It was developed at a community aphasia centre where volunteers talk with people with chronic aphasia and their families.",
+        "A review suggests communication partner training should be used to build partners' skill in supporting the communication of people with chronic aphasia."
+      ],
+      "how_progress_is_judged": [
+        "In one trial, volunteers were rated on acknowledging and revealing the competence of their partners with aphasia.",
+        "The same trial also rated the social and message-exchange skills of the people with aphasia."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Aphasia (Treatment, Partner Approaches).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/aphasia/"
+        },
+        {
+          "citation": "Kagan, A., Black, S. E., Duchan, J. F., Simmons-Mackie, N., & Square, P. (2001). Training volunteers as conversation partners using \"Supported Conversation for Adults With Aphasia\" (SCA): A controlled trial. Journal of Speech, Language, and Hearing Research, 44(3), 624-638. DOI 10.1044/1092-4388(2001/051).",
+          "url": "https://doi.org/10.1044/1092-4388(2001/051)"
+        },
+        {
+          "citation": "Simmons-Mackie, N., Raymer, A., & Cherney, L. R. (2016). Communication partner training in aphasia: An updated systematic review. Archives of Physical Medicine and Rehabilitation, 97(12), 2202-2221.e8. DOI 10.1016/j.apmr.2016.03.023.",
+          "url": "https://doi.org/10.1016/j.apmr.2016.03.023"
+        }
+      ],
+      "strength": "Evidence: from a controlled trial of 20 trained and 20 control volunteers"
+    },
+    {
+      "id": "vocal-hygiene",
+      "name": "Vocal hygiene",
+      "full_name": "Vocal hygiene",
+      "area": "voice",
+      "aliases": [
+        "Vocal hygiene education"
+      ],
+      "modules": [
+        "VOI"
+      ],
+      "chip_areas": [
+        "voice"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "An indirect approach, part of patient education: information about the impact of vocal misuse and strategies for maintaining vocal health.",
+        "Clinicians may begin by identifying behaviours such as shouting, throat clearing and poor hydration, then add practices such as voice conservation, drinking plenty of water and talking at moderate volume."
+      ],
+      "when_it_fits": [
+        "ASHA says a therapy plan typically involves at least one direct approach and one or more indirect approaches, based on the person's condition and goals.",
+        "The studies opened were with teachers with voice disorders and with professional voice users."
+      ],
+      "how_progress_is_judged": [
+        "In one trial, change was measured before and after treatment with the Voice Handicap Index, a voice severity self-rating scale and acoustic analysis."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Voice Disorders.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
+        },
+        {
+          "citation": "Vermeulen, R., du Toit, M., van Lierde, K., & van der Linde, J. (2022). The Effect of Vocal Hygiene Education Programs on Voice Quality in Professional Voice Users: A Systematic Review. Journal of Speech, Language, and Hearing Research, 65(12), 4700-4713. DOI 10.1044/2022_JSLHR-22-00097.",
+          "url": "https://doi.org/10.1044/2022_JSLHR-22-00097"
+        },
+        {
+          "citation": "Roy, N., Weinrich, B., Gray, S. D., Tanner, K., Toledo, S. W., Dove, H., Corbin-Lewis, K., & Stemple, J. C. (2002). Voice Amplification Versus Vocal Hygiene Instruction for Teachers With Voice Disorders: A Treatment Outcomes Study. Journal of Speech, Language, and Hearing Research, 45(4), 625-638. DOI 10.1044/1092-4388(2002/050).",
+          "url": "https://doi.org/10.1044/1092-4388(2002/050)"
+        }
+      ],
+      "strength": "Evidence: thin; mixed results in professional voice users, and direct voice therapy did better than vocal hygiene education alone"
+    },
+    {
+      "id": "resonant-voice",
+      "name": "Resonant voice",
+      "full_name": "Resonant voice therapy",
+      "area": "voice",
+      "aliases": [
+        "Resonant Voice Therapy"
+      ],
+      "modules": [
+        "VOI"
+      ],
+      "chip_areas": [
+        "voice"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Resonant voice is voice produced with easy phonation and felt as oral vibration, usually on the anterior alveolar ridge or lips or higher in the face.",
+        "The programme uses humming and voiced and voiceless productions, shaped into phrases and conversation, aiming for the strongest, cleanest voice with the least effort and vocal fold impact."
+      ],
+      "when_it_fits": [
+        "ASHA says most physiologic voice therapy approaches may be used with a variety of disorders that result in hyper- and hypofunctional vocal patterns."
+      ],
+      "how_progress_is_judged": [
+        "It uses a continuum of oral sensations and easy phonation, building from basic speech gestures through conversational speech.",
+        "In one review, the outcomes reported were perceptual voice quality, the Voice Handicap Index-30 and acoustic measures such as maximum phonation time and jitter."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Voice Disorders (Treatment: Physiologic Voice Therapy, Resonant Voice Therapy).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
+        },
+        {
+          "citation": "Yiu, E. M.-L., Lo, M. C. M., & Barrett, E. A. (2017). A systematic review of resonant voice therapy. International Journal of Speech-Language Pathology, 19(1), 17-29. DOI 10.1080/17549507.2016.1226953.",
+          "url": "https://doi.org/10.1080/17549507.2016.1226953"
+        },
+        {
+          "citation": "Gu, Y., Wu, Y., Wang, Y., Zhu, Y., Huang, Z., & Wang, Y. (2026). Efficacy of Resonant Voice Therapy in Individuals With Voice Disorders: Systematic Review and Meta-Analysis. Journal of Voice (online ahead of print). DOI 10.1016/j.jvoice.2026.02.009.",
+          "url": "https://doi.org/10.1016/j.jvoice.2026.02.009"
+        }
+      ],
+      "strength": "Evidence: thin to moderate, with a small number of high-quality trials"
+    },
+    {
+      "id": "lsvt-loud",
+      "name": "LSVT LOUD",
+      "full_name": "Lee Silverman Voice Treatment (LSVT LOUD)",
+      "area": "voice",
+      "aliases": [
+        "LSVT-LOUD",
+        "LSVT",
+        "Lee Silverman Voice Treatment"
+      ],
+      "modules": [
+        "VOI"
+      ],
+      "chip_areas": [
+        "voice"
+      ],
+      "propose": "yes",
+      "progress_kind": "time",
+      "what_it_is": [
+        "An intensive programme that targets high phonatory effort to improve loudness, focusing on increased vocal fold adduction and respiration.",
+        "ASHA notes it may also influence intelligibility, voice quality or both."
+      ],
+      "when_it_fits": [
+        "The studies opened were with people with Parkinson's disease, looking at the speech and voice difficulties that come with it.",
+        "ASHA lists it among treatment options for addressing dysarthria."
+      ],
+      "how_progress_is_judged": [
+        "In the studies opened, treatment was a 1-month course, with 16 sessions at 4 a week in one of them.",
+        "One trial measured sound pressure level in reading and spontaneous speech, and self-rated communication, at the start, at 1 month and at 7 months."
+      ],
+      "timing_default": "16 sessions, 4 a week, over 4 weeks",
+      "timing_source": "Ramig et al. (1995): 16 sessions over 1 month; the RCT (Ramig et al., 2018) also used a 1-month course.",
+      "timing_label": "Ramig et al. (1995)",
+      "timing_notes": [],
+      "course": true,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Dysarthria in Adults.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/dysarthria-in-adults/"
+        },
+        {
+          "citation": "Ramig, L., Halpern, A., Spielman, J., Fox, C., & Freeman, K. (2018). Speech treatment in Parkinson's disease: Randomized controlled trial (RCT). Movement Disorders, 33(11), 1777-1791. DOI 10.1002/mds.27460.",
+          "url": "https://doi.org/10.1002/mds.27460"
+        },
+        {
+          "citation": "Ramig, L. O., Countryman, S., Thompson, L. L., & Horii, Y. (1995). Comparison of two forms of intensive speech treatment for Parkinson disease. Journal of Speech and Hearing Research, 38(6), 1232-1251. DOI 10.1044/jshr.3806.1232.",
+          "url": "https://doi.org/10.1044/jshr.3806.1232"
+        }
+      ],
+      "strength": "Evidence: two studies; in one trial, sound pressure level gains were greater than in the comparison groups"
+    },
+    {
+      "id": "vocal-function-exercises",
+      "name": "Vocal Function Exercises",
+      "full_name": "Vocal Function Exercises (VFEs; Stemple)",
+      "area": "voice",
+      "aliases": [
+        "VFE",
+        "VFEs"
+      ],
+      "modules": [
+        "VOI"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "mixed",
+      "what_it_is": [
+        "A series of systematic voice manipulations that work to strengthen and coordinate the laryngeal muscles.",
+        "There are four exercises: warm-up, stretching, contracting and power, done in a soft, engaged tone with a semi-occluded vocal tract and no tension."
+      ],
+      "when_it_fits": [
+        "ASHA says most physiologic approaches may be used with a variety of disorders that result in hyper- and hypofunctional vocal patterns.",
+        "One review reports outcome studies in people with normal and disordered voices, people with presbylaryngeus and professional voice users."
+      ],
+      "how_progress_is_judged": [
+        "Exercises are done twice a day, morning and evening, in sets of two.",
+        "Maximum phonation time goals are set from the person's lung capacity and an airflow rate of 80 mL/sec."
+      ],
+      "timing_default": "Twice a day, two sets each; review at 4 weeks",
+      "timing_source": "ASHA (schedule); Stemple et al. (1994) measured outcomes after 4 weeks.",
+      "timing_label": "ASHA; Stemple et al. (1994)",
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Voice Disorders (Treatment Options, Physiologic Voice Therapy, Vocal Function Exercises).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
+        },
+        {
+          "citation": "Stemple, J. C., Lee, L., D'Amico, B., & Pickup, B. (1994). Efficacy of vocal function exercises as a method of improving voice production. Journal of Voice, 8(3), 271-278. DOI 10.1016/S0892-1997(05)80299-1.",
+          "url": "https://doi.org/10.1016/S0892-1997(05)80299-1"
+        },
+        {
+          "citation": "Angadi, V., Croake, D., & Stemple, J. (2019). Effects of Vocal Function Exercises: A Systematic Review. Journal of Voice, 33(1), 124.e13-124.e34. DOI 10.1016/j.jvoice.2017.08.031.",
+          "url": "https://doi.org/10.1016/j.jvoice.2017.08.031"
+        }
+      ],
+      "strength": "Evidence: one review of 21 studies, whose authors rate it moderate to strong"
+    },
+    {
+      "id": "sovte",
+      "name": "SOVTE",
+      "full_name": "Semi-occluded vocal tract exercises",
+      "area": "voice",
+      "aliases": [
+        "Semi-occluded vocal tract exercises",
+        "SOVT"
+      ],
+      "modules": [
+        "VOI"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Exercises that narrow the vocal tract at a point above the vocal folds, to maximise interaction between vocal fold vibration and the vocal tract and to produce resonant voice.",
+        "Examples include phonating through a straw or tube, lip trills and tongue trills."
+      ],
+      "when_it_fits": [
+        "One trial was with adults aged 32 to 72 who had dysphonia, vocal fatigue or both.",
+        "One review covered dysfunctional and organic dysphonia."
+      ],
+      "how_progress_is_judged": [
+        "In straw phonation, practice moves from sustained vowels, pitch glides and humming songs to the intonation and stress patterns of speech, and the straw is eventually reduced and dropped.",
+        "One trial used a fixed schedule: six weekly sessions of 30–60 minutes plus a home exercise programme."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Voice Disorders.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
+        },
+        {
+          "citation": "Pozzali, I., Pizzorni, N., Ruggeri, A., Schindler, A., & Dal Farra, F. (2024). Effectiveness of Semi-Occluded Vocal Tract Exercises (SOVTEs) in Patients with Dysphonia: A Systematic Review and Meta-Analysis. Journal of Voice, 38(1), 245.e17-245.e35. DOI 10.1016/j.jvoice.2021.06.009.",
+          "url": "https://doi.org/10.1016/j.jvoice.2021.06.009"
+        },
+        {
+          "citation": "Kapsner-Smith, M. R., Hunter, E. J., Kirkham, K., Cox, K., & Titze, I. R. (2015). A Randomized Controlled Trial of Two Semi-Occluded Vocal Tract Voice Therapy Protocols. Journal of Speech, Language, and Hearing Research, 58(3), 535-549. DOI 10.1044/2015_JSLHR-S-13-0231.",
+          "url": "https://doi.org/10.1044/2015_JSLHR-S-13-0231"
+        }
+      ],
+      "strength": "Evidence: thin, rated very low quality in one review"
+    },
+    {
+      "id": "lidcombe-under-6",
+      "name": "Lidcombe",
+      "full_name": "Lidcombe Program of early stuttering intervention",
+      "area": "fluency",
+      "aliases": [
+        "Lidcombe (under 6)",
+        "Lidcombe Program",
+        "Lidcombe Programme"
+      ],
+      "modules": [
+        "FLU"
+      ],
+      "chip_areas": [
+        "fluency"
+      ],
+      "propose": "yes",
+      "prompt_scope": "children under 6",
+      "progress_kind": "mixed",
+      "what_it_is": [
+        "A parent-implemented treatment for early stuttering, developed for children younger than 6 years and not designed to be used by parents without a clinician.",
+        "The parent gives verbal feedback on stutter-free and stuttered speech in daily practice sessions and natural conversations, and rates severity each day from 0 (no stuttering) to 10 (extremely severe)."
+      ],
+      "when_it_fits": [
+        "Developed for children younger than 6 years, and also suitable for some older children.",
+        "In the studies reviewed, the children were aged between two and six years."
+      ],
+      "how_progress_is_judged": [
+        "Stage 2 starts after three weekly consultations in a row with the week's parent ratings at 0–1, at least four of the seven at 0, and a clinician rating of 0–1.",
+        "For some children the criteria may be modified to allow more stuttering, a decision taken together with the parent."
+      ],
+      "timing_default": "Stage 1: weekly. Stage 2: visits after 2, 2, 4, 4, 8, 8, then 16 weeks",
+      "timing_source": "Lidcombe Program Trainers Consortium treatment guide.",
+      "timing_label": "Lidcombe Program Guide v1.7c (August 2025)",
+      "timing_notes": [
+        "Severity rating (SR), guide v1.7c: 0 = no stuttering, 1 = extremely mild, 10 = extremely severe."
+      ],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Stuttering, Cluttering, and Fluency. Treatment of Preschool Children Who Stutter, Operant treatment.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/"
+        },
+        {
+          "citation": "Lidcombe Program Trainers Consortium (Onslow, M., Webber, M., Harrison, E., et al.). The Lidcombe Program Guide, Version 1.7c, August 2025 (hosted by University of Technology Sydney).",
+          "url": "https://drupal.uts.edu.au/sites/default/files/2025-08/The%20Lidcombe%20Program%20Treatment%20Guide%20V1.7c_2025-08-14.pdf"
+        },
+        {
+          "citation": "Sjøstrand, Å., Kefalianos, E., Hofslundsengen, H., Guttormsen, L. S., Kirmess, M., Lervåg, A., Hulme, C., & Bottegaard Næss, K.-A. (2021). Non-pharmacological interventions for stuttering in children six years and younger. Cochrane Database of Systematic Reviews, 2021(9), CD013489. DOI 10.1002/14651858.CD013489.pub2.",
+          "url": "https://doi.org/10.1002/14651858.CD013489.pub2"
+        }
+      ],
+      "strength": "Evidence: thin, from four trials against a wait-list, with very low certainty"
+    },
+    {
+      "id": "restart-dcm",
+      "name": "RESTART-DCM",
+      "full_name": "RESTART Demands and Capacities Model based treatment (RESTART-DCM)",
+      "area": "fluency",
+      "aliases": [
+        "RESTART DCM",
+        "Demands and Capacities Model"
+      ],
+      "modules": [
+        "FLU"
+      ],
+      "chip_areas": [
+        "fluency"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "An indirect treatment, trialled with preschool children who stutter, premised on the idea that positive changes in the child's functioning or environment will lead to less stuttering.",
+        "In one trial, parents were trained to lower demands and so reduce communicative pressure, for example by slowing their speech; the child's capacities for fluency were then trained if deemed necessary."
+      ],
+      "when_it_fits": [
+        "Studied with preschool children who stutter.",
+        "One trial took children aged 3–6 years with at least 3% of syllables stuttered and at least 6 months since onset."
+      ],
+      "how_progress_is_judged": [
+        "In one trial, treatment was gradually reduced if the child showed acceptable speech and parents had mastered a fluency-enhancing environment and knew what to do if stuttering came back.",
+        "That trial's main outcome was the percentage of children not stuttering at 18 months, defined as 1.5% of syllables stuttered or fewer."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "de Sonneville-Koedoot, C., Stolk, E., Rietveld, T., & Franken, M.-C. (2015). Direct versus Indirect Treatment for Preschool Children who Stutter: The RESTART Randomized Trial. PLoS ONE, 10(7), e0133758. DOI 10.1371/journal.pone.0133758.",
+          "url": "https://doi.org/10.1371/journal.pone.0133758"
+        },
+        {
+          "citation": "Franken, M.-C. J., Kielstra-Van der Schalk, C. J., & Boelens, H. (2005). Experimental treatment of early stuttering: A preliminary study. Journal of Fluency Disorders, 30(3), 189–199. DOI 10.1016/j.jfludis.2005.05.002.",
+          "url": "https://doi.org/10.1016/j.jfludis.2005.05.002"
+        },
+        {
+          "citation": "Onslow, M., & Lowe, R. (2019). After the RESTART trial: six guidelines for clinical trials of early stuttering intervention. International Journal of Language & Communication Disorders, 54(4), 517–528. DOI 10.1111/1460-6984.12463.",
+          "url": "https://doi.org/10.1111/1460-6984.12463"
+        }
+      ],
+      "strength": "Evidence: limited, from two trials against Lidcombe, one of RESTART-DCM and one of a Demands and Capacities Model treatment"
+    },
+    {
+      "id": "integrated-approach-guitar",
+      "name": "Guitar's integrated approach",
+      "full_name": "Integrated (combined) stuttering modification and fluency shaping approach, Guitar",
+      "area": "fluency",
+      "aliases": [
+        "Integrated approach (Guitar)",
+        "Integrated approach"
+      ],
+      "modules": [
+        "FLU"
+      ],
+      "chip_areas": [
+        "fluency"
+      ],
+      "propose": "yes",
+      "progress_kind": "mixed",
+      "what_it_is": [
+        "This approach integrates stuttering modification with fluency shaping, which establishes fluency and generalises it to daily speaking; therapy also includes reducing avoidance and speech-related fears and modifying the form of stuttering.",
+        "The adult sequence is fluency shaping followed by stuttering modification; one alternative begins with stuttering modification, then uses fluency shaping."
+      ],
+      "when_it_fits": [
+        "A combined approach may be indicated when the person responds somewhat favourably to trial therapy of both kinds.",
+        "Many elementary-school children are suited, and those with substantial negative emotion who tolerate structure well may be excellent candidates."
+      ],
+      "how_progress_is_judged": [
+        "The combined programme's first goal is five minutes of entirely fluent, slow prolonged conversation with the clinician; rate goals then rise to 180 syllables per minute or until the rate sounds normal.",
+        "With a child who starts with stuttering modification, the clinician checks after five or six hours whether negative emotions towards speech have diminished, and fluency shaping begins once fear has lowered substantially."
+      ],
+      "timing_default": "Review after 5–6 hours of stuttering modification (school-age children)",
+      "timing_source": "Guitar & Peters, Stuttering Foundation.",
+      "timing_label": "Guitar & Peters, Stuttering Foundation",
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "study",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Fluency Disorders.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/"
+        },
+        {
+          "citation": "Stuttering Foundation of America. Guitar, B., & Peters, T. J. Stuttering: An Integration of Contemporary Therapies (Publication No. 0016, 5th edition 2013, 2nd printing 2017).",
+          "url": "https://www.stutteringhelp.org/sites/default/files/Book0016.pdf"
+        },
+        {
+          "citation": "Karani, T. F., & Mupawose, A. (2020). A descriptive analysis of assessment measures on the effectiveness of a comprehensive stuttering intervention approach: A single case study. South African Journal of Communication Disorders, 67(1), e1–e9. DOI 10.4102/sajcd.v67i1.648.",
+          "url": "https://doi.org/10.4102/sajcd.v67i1.648"
+        }
+      ],
+      "strength": "Evidence: thin, resting on the authors' clinical experience and one single-case study"
+    },
+    {
+      "id": "avoidance-reduction-therapy-sisskin",
+      "name": "Avoidance-reduction therapy",
+      "full_name": "Avoidance Reduction Therapy for Stuttering (ARTS)",
+      "area": "fluency",
+      "aliases": [
+        "Avoidance-reduction therapy (Sisskin)",
+        "ARTS",
+        "Avoidance Reduction Therapy for Stuttering"
+      ],
+      "modules": [
+        "FLU"
+      ],
+      "chip_areas": [
+        "fluency"
+      ],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "A behavioural therapy for children and adults that combines speech therapy and counselling to reduce learned physical and socioemotional struggle.",
+        "The person does activities, such as self-disclosing or going to a place where they fear speaking, along a fear hierarchy of situations from low risk to high risk."
+      ],
+      "when_it_fits": [
+        "Described for children, including school-age children, and adults who stutter.",
+        "ASHA says struggle can accompany stuttering for some people, and can result in avoiding, not taking part or holding back verbally in social, academic or professional situations."
+      ],
+      "how_progress_is_judged": [
+        "In one clinical article, outcomes are less often measured by the frequency of stuttered moments and more often by the person's reported comfort and confidence in daily communication.",
+        "Goals reflect the person's own priorities for speaking ease, self-representation and socioemotional well-being."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Stuttering, Cluttering, and Fluency.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/"
+        },
+        {
+          "citation": "Sisskin, V., & Goldstein, B. (2022). Avoidance Reduction Therapy for School-Age Children Who Stutter. Seminars in Speech and Language, 43(2), 147-160. DOI 10.1055/s-0042-1742695.",
+          "url": "https://doi.org/10.1055/s-0042-1742695"
+        },
+        {
+          "citation": "Sisskin, V., Brow, N., Goldstein, B., Goldstein-Schuff, C., Shaw, K., & Wertz, J. (2026). Avoidance Reduction Therapy for Stuttering: Case Spotlights Through an ARTS Lens. Perspectives of the ASHA Special Interest Groups, 11(2), 340-355. DOI 10.1044/2025_PERSP-25-00234.",
+          "url": "https://doi.org/10.1044/2025_PERSP-25-00234"
+        }
+      ],
+      "strength": "Evidence: thin, from descriptive articles with illustrative cases"
+    },
+    {
+      "id": "structured-literacy",
+      "name": "Structured literacy",
+      "full_name": "Structured literacy (Orton–Gillingham-based instruction)",
+      "area": "literacy",
+      "aliases": [
+        "Structured literacy (Orton-Gillingham principles)",
+        "Orton-Gillingham"
+      ],
+      "modules": [
+        "LIT"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Structured literacy is an umbrella term for instructional approaches that bring all aspects of spoken language into the teaching of reading, spelling and writing.",
+        "Orton–Gillingham is an intensive, sequential, phonics-based system that is multisensory, using visual, auditory and kinaesthetic learning."
+      ],
+      "when_it_fits": [
+        "Used for students with reading, spelling and writing difficulties typically associated with dyslexia.",
+        "It is most often associated with one-to-one instruction, though small-group use is not uncommon."
+      ],
+      "how_progress_is_judged": [
+        "In the Orton–Gillingham description, material moves from simple, well-learned content to more complex content as mastery is achieved.",
+        "The instructor continuously monitors the student's verbal, nonverbal and written responses to identify problems and progress."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Written Language Disorders (Treatment, section 'Orton–Gillingham (OG)-Based Interventions').",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/written-language-disorders/"
+        },
+        {
+          "citation": "Stevens, E. A., Austin, C., Moore, C., Scammacca, N., Boucher, A. N., & Vaughn, S. (2021). Current state of the evidence: Examining the effects of Orton-Gillingham reading interventions for students with or at risk for word-level reading disabilities. Exceptional Children, 87(4), 397–417. DOI 10.1177/0014402921993406.",
+          "url": "https://doi.org/10.1177/0014402921993406"
+        },
+        {
+          "citation": "Fallon, K. A., & Katz, L. A. (2020). Structured literacy intervention for students with dyslexia: Focus on growing morphological skills. Language, Speech, and Hearing Services in Schools, 51(2), 336–344. DOI 10.1044/2019_LSHSS-19-00019.",
+          "url": "https://doi.org/10.1044/2019_LSHSS-19-00019"
+        }
+      ],
+      "strength": "Evidence: weak for Orton–Gillingham, with no statistically significant effects in one meta-analysis"
+    },
+    {
+      "id": "phonological-awareness-intervention",
+      "name": "Phonological awareness intervention",
+      "full_name": "Phonological awareness intervention",
+      "area": "literacy",
+      "aliases": [
+        "Phonological awareness"
+      ],
+      "modules": [
+        "LIT"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Builds awareness of sound patterns in words, including rhyming, syllables, beginning sounds, segmenting and blending.",
+        "In one review of studies, phonemic awareness instruction was more effective when taught with letters than without."
+      ],
+      "when_it_fits": [
+        "In one review of studies, phonemic awareness instruction helped preschoolers, kindergartners and first graders, including readers at risk of or with a reading disability.",
+        "In another, with children suspected of having a reading disability, effects were strongest in kindergarten and first grade, with positive outcomes also found for older children."
+      ],
+      "how_progress_is_judged": [
+        "ASHA says treatment goals and targets are left to the discretion of individual clinicians.",
+        "One review found instruction more effective at 5 to 18 hours than longer; another found no significant link between cumulative intensity and child performance."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Written Language Disorders: Intervention Target Areas.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/written-language-disorders/intervention-target-areas/"
+        },
+        {
+          "citation": "Ehri, L. C., Nunes, S. R., Willows, D. M., Schuster, B. V., Yaghoub-Zadeh, Z., & Shanahan, T. (2001). Phonemic awareness instruction helps children learn to read: Evidence from the National Reading Panel's meta-analysis. Reading Research Quarterly, 36(3), 250-287. DOI 10.1598/RRQ.36.3.2.",
+          "url": "https://doi.org/10.1598/RRQ.36.3.2"
+        },
+        {
+          "citation": "Rehfeld, D. M., Kirkpatrick, M., O'Guinn, N., & Renbarger, R. (2022). A meta-analysis of phonemic awareness instruction provided to children suspected of having a reading disability. Language, Speech, and Hearing Services in Schools, 53(4), 1177-1201. DOI 10.1044/2022_LSHSS-21-00160.",
+          "url": "https://doi.org/10.1044/2022_LSHSS-21-00160"
+        }
+      ],
+      "strength": "Evidence: two meta-analyses; in the one on children suspected of having a reading disability, effects varied by the outcome measured"
+    },
+    {
+      "id": "vocabulary-instruction",
+      "name": "Vocabulary instruction",
+      "full_name": "Vocabulary instruction (direct / robust vocabulary instruction)",
+      "area": "literacy",
+      "aliases": [
+        "Robust vocabulary instruction"
+      ],
+      "modules": [
+        "LIT"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Clinicians can carefully select words for direct instruction; these may include academic words used across subjects or discipline-specific words needed to understand academic material.",
+        "One framework emphasises instruction that offers rich information about words and their uses, with student-friendly explanations and meaningful learning activities."
+      ],
+      "when_it_fits": [
+        "ASHA says adolescents can also benefit from direct vocabulary instruction.",
+        "In one review of studies with children aged 5–11 with DLD, interventions tended to be delivered individually in school by speech and language therapists."
+      ],
+      "how_progress_is_judged": [
+        "In one review of studies, the most common outcome measure was expressive target-word tests, such as picture naming and word definitions.",
+        "In that review, gains did not generally transfer to words that were not targeted, and lessened after therapy."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Spoken Language Disorders.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/"
+        },
+        {
+          "citation": "Guilford Publications (ERIC record ED465992). Beck, I. L., McKeown, M. G., & Kucan, L. (2002). Bringing Words to Life: Robust Vocabulary Instruction. Solving Problems in the Teaching of Literacy..",
+          "url": "https://eric.ed.gov/?id=ED465992"
+        },
+        {
+          "citation": "Ansari, R., Chiat, S., Cartwright, M., & Herman, R. (2025). Vocabulary interventions for children with developmental language disorder: a systematic review. Frontiers in Psychology, 16, 1517311. DOI 10.3389/fpsyg.2025.1517311.",
+          "url": "https://doi.org/10.3389/fpsyg.2025.1517311"
+        }
+      ],
+      "strength": "Evidence: thin for children aged 5–11 with DLD, from studies mostly of medium quality"
+    },
+    {
+      "id": "reciprocal-teaching",
+      "name": "Reciprocal teaching",
+      "full_name": "Reciprocal teaching",
+      "area": "literacy",
+      "aliases": [],
+      "modules": [
+        "LIT"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "An instructional procedure designed to teach students cognitive strategies that might lead to improved reading comprehension.",
+        "In the studies opened, the tutor and students took turns leading a dialogue about the text, using four activities: summarising, questioning, clarifying and predicting."
+      ],
+      "when_it_fits": [
+        "Studied with seventh-grade students with comprehension difficulties.",
+        "In one review, results were mostly non-significant when below-average students were taught, yet usually significant when all other students were taught."
+      ],
+      "how_progress_is_judged": [
+        "In the studies opened, change was seen in the quality of students' summaries and questions and on comprehension tests.",
+        "One review found larger effects on experimenter-developed comprehension tests than on standardised tests."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "Palincsar, A. S., & Brown, A. L. (1984). Reciprocal teaching of comprehension-fostering and comprehension-monitoring activities. Cognition and Instruction, 1(2), 117-175. DOI 10.1207/s1532690xci0102_1.",
+          "url": "https://doi.org/10.1207/s1532690xci0102_1"
+        },
+        {
+          "citation": "Rosenshine, B., & Meister, C. (1994). Reciprocal teaching: A review of the research. Review of Educational Research, 64(4), 479-530. DOI 10.3102/00346543064004479.",
+          "url": "https://doi.org/10.3102/00346543064004479"
+        },
+        {
+          "citation": "ERIC (Institute of Education Sciences): Rosenshine, B., & Meister, C. E. (1993). Reciprocal Teaching: A Review of 19 Experimental Studies. Technical Report No. 574. Center for the Study of Reading, Urbana, IL (ED356456)..",
+          "url": "https://eric.ed.gov/?id=ED356456"
+        }
+      ],
+      "strength": "Evidence: mixed, with results usually non-significant on standardised tests in one review"
+    },
+    {
+      "id": "auditory-verbal-therapy",
+      "name": "Auditory-Verbal Therapy",
+      "full_name": "Auditory-Verbal Therapy (AVT)",
+      "area": "hearing",
+      "aliases": [
+        "AVT",
+        "Auditory-Verbal Therapy (AVT) hierarchy"
+      ],
+      "modules": [
+        "HEAR"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "The clinician guides and coaches families and care partners to be the primary facilitators of their child's listening and spoken language.",
+        "Spoken language is built exclusively through listening, using hearing technologies such as cochlear implants; formal signed systems and speechreading are not directly taught."
+      ],
+      "when_it_fits": [
+        "The AVT principles place it after early diagnosis of hearing loss in newborns, infants, toddlers and young children, with immediate audiological management and appropriate hearing technology.",
+        "Its primary goal is age-appropriate spoken language, used as the primary or sole method of communication."
+      ],
+      "how_progress_is_judged": [
+        "The AVT principles call for ongoing formal and informal diagnostic assessment to build an individual plan, monitor progress and evaluate how well the plan works for the child and family."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Language and Communication of Deaf and Hard of Hearing Children.",
+          "url": "https://www.asha.org/practice-portal/professional-issues/language-communication-deaf-hard-of-hearing-children/"
+        },
+        {
+          "citation": "Brennan-Jones, C. G., White, J., Rush, R. W., & Law, J. (2014). Auditory-verbal therapy for promoting spoken language development in children with permanent hearing impairments. Cochrane Database of Systematic Reviews, 2014(3), CD010100. DOI 10.1002/14651858.CD010100.pub2.",
+          "url": "https://doi.org/10.1002/14651858.CD010100.pub2"
+        },
+        {
+          "citation": "AG Bell Academy for Listening and Spoken Language. Principles of Certified LSL Specialists: Principles of Certified LSLS Auditory-Verbal Therapists (LSLS Cert. AVT)..",
+          "url": "https://agbellacademy.org/certification/principles-of-lsl-specialists/"
+        }
+      ],
+      "strength": "Evidence: thin, with no studies meeting a Cochrane review's inclusion criteria"
+    },
+    {
+      "id": "listening-and-spoken-language-strategies",
+      "name": "Listening and spoken language strategies",
+      "full_name": "Listening and spoken language (LSL) strategies",
+      "area": "hearing",
+      "aliases": [
+        "Listening and spoken language",
+        "LSL strategies"
+      ],
+      "modules": [
+        "HEAR"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Interventions that emphasise developing, using and understanding spoken language through listening, for children and families who are targeting spoken language.",
+        "LSL specialists guide and coach families and care partners on auditory, speech and language strategies and on how to maintain devices."
+      ],
+      "when_it_fits": [
+        "For children and families targeting spoken language; LSL goals emphasise early and consistent use of well-fitted hearing technology such as hearing aids or cochlear implants.",
+        "ASHA notes that some families first explore a range of languages and communication systems and may change or combine approaches over time."
+      ],
+      "how_progress_is_judged": [
+        "ASHA states the aim as spoken language development comparable to hearing peers by early childhood.",
+        "ASHA says language and communication plans need ongoing assessment to see whether the child is making expected progress."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Languages and Communication Systems for Deaf and Hard of Hearing Children (Professional Issues: Language and Communication of Deaf and Hard of Hearing Children).",
+          "url": "https://www.asha.org/practice-portal/professional-issues/language-communication-deaf-hard-of-hearing-children/languages-and-communication-systems-for-deaf-and-hard-of-hearing-children/"
+        },
+        {
+          "citation": "Brennan-Jones, C. G., White, J., Rush, R. W., & Law, J. (2014). Auditory-verbal therapy for promoting spoken language development in children with permanent hearing impairments. Cochrane Database of Systematic Reviews, 2014(3), CD010100. DOI 10.1002/14651858.CD010100.pub2.",
+          "url": "https://doi.org/10.1002/14651858.CD010100.pub2"
+        },
+        {
+          "citation": "Kaipa, R., & Danser, M. L. (2016). Efficacy of auditory-verbal therapy in children with hearing impairment: A systematic review from 1993 to 2015. International Journal of Pediatric Otorhinolaryngology, 86, 124-134. DOI 10.1016/j.ijporl.2016.04.033.",
+          "url": "https://doi.org/10.1016/j.ijporl.2016.04.033"
+        }
+      ],
+      "strength": "Evidence: thin, from reviews of auditory-verbal therapy that report limited evidence"
+    },
+    {
+      "id": "family-coaching-hearing",
+      "name": "Family coaching (hearing)",
+      "full_name": "Family-centred early intervention with parent/family coaching for children who are deaf or hard of hearing",
+      "area": "hearing",
+      "aliases": [
+        "Family coaching"
+      ],
+      "modules": [
+        "HEAR"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Family-centred early intervention for children who are deaf and hard of hearing is guided by principles that include partnership between families and professionals, informed decision making and access to support services.",
+        "ASHA says early intervention from birth to 3 years is typically home based and often includes a parent or family coaching model."
+      ],
+      "when_it_fits": [
+        "Described for children who are deaf and hard of hearing and their families.",
+        "One trial enrolled children aged 6 to 24 months with moderate to profound bilateral hearing loss."
+      ],
+      "how_progress_is_judged": [
+        "One trial measured the child's prelinguistic skills with the Communication and Symbolic Behavior Scales, and the parent's use of communication support strategies during naturalistic play."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Hearing Loss in Children.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/hearing-loss-in-children/"
+        },
+        {
+          "citation": "Moeller, M. P., Carr, G., Seaver, L., Stredler-Brown, A., & Holzinger, D. (2013). Best practices in family-centered early intervention for children who are deaf or hard of hearing: An international consensus statement. Journal of Deaf Studies and Deaf Education, 18(4), 429-445. DOI 10.1093/deafed/ent034.",
+          "url": "https://doi.org/10.1093/deafed/ent034"
+        },
+        {
+          "citation": "Roberts, M. Y. (2019). Parent-implemented communication treatment for infants and toddlers with hearing loss: A randomized pilot trial. Journal of Speech, Language, and Hearing Research, 62(1), 143-152. DOI 10.1044/2018_JSLHR-L-18-0079.",
+          "url": "https://doi.org/10.1044/2018_JSLHR-L-18-0079"
+        }
+      ],
+      "strength": "Evidence: thin, from a consensus statement and one very small pilot trial"
+    },
+    {
+      "id": "postural-and-bolus-modifications",
+      "name": "Postural and bolus modifications",
+      "full_name": "Postural techniques and bolus (diet) modifications for dysphagia",
+      "area": "dysphagia",
+      "aliases": [
+        "Postural modifications",
+        "Bolus modifications",
+        "Postural and bolus modification"
+      ],
+      "modules": [
+        "DYSPH"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Compensatory techniques that alter the swallow while in use, without lasting functional change, for difficulties that cannot be or are not yet rehabilitated sufficiently.",
+        "Postures include chin-down, chin-up and head rotation, and bolus changes include liquid viscosity, food texture, taste, temperature and bolus size."
+      ],
+      "when_it_fits": [
+        "ASHA's adult guidance says postural techniques may be appropriate for people with neurological impairments, head and neck cancer resections and other structural damage.",
+        "With children, posture and diet changes aim to increase safety, and ASHA notes that no single posture works for all people."
+      ],
+      "how_progress_is_judged": [
+        "ASHA's paediatric guidance says instrumental assessment gives necessary information on how well swallow-safety techniques work.",
+        "ASHA's adult guidance says ongoing assessment can include checking changes in swallow function after intervention, including diet modification."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Adult Dysphagia.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/"
+        },
+        {
+          "citation": "ASHA Practice Portal: Pediatric Feeding and Swallowing.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/pediatric-feeding-and-swallowing/"
+        },
+        {
+          "citation": "Logemann, J. A., Gensler, G., Robbins, J., Lindblad, A. S., Brandt, D., Hind, J. A., Kosek, S., Dikeman, K., Kazandjian, M., Gramigna, G. D., Lundy, D., McGarvey-Toler, S., & Miller Gardner, P. J. (2008). A randomized study of three interventions for aspiration of thin liquids in patients with dementia or Parkinson's disease. Journal of Speech, Language, and Hearing Research, 51(1), 173-183. DOI 10.1044/1092-4388(2008/013).",
+          "url": "https://doi.org/10.1044/1092-4388(2008/013)"
+        }
+      ],
+      "strength": "Evidence: mixed; immediate elimination of aspiration on thin liquids was reported in one study, with longer-term impact still to be studied"
+    },
+    {
+      "id": "oral-motor-exercises-feeding",
+      "name": "Oral-motor exercises (feeding)",
+      "full_name": "Oral-motor exercises (OME) / oral motor interventions (OMI) for paediatric feeding and swallowing",
+      "area": "dysphagia",
+      "aliases": [
+        "Oral-motor exercises",
+        "Oral motor exercises"
+      ],
+      "modules": [],
+      "chip_areas": [],
+      "propose": "only_if_named",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Oral-motor exercises have been studied as a treatment for children with swallowing disorders, and the studies reviewed used a wide variety of exercises.",
+        "In preterm infants, the oral motor interventions reviewed were non-nutritive sucking, oral or perioral stimulation, and the two together."
+      ],
+      "when_it_fits": [
+        "Arvedson et al. (2010) found insufficient evidence to determine these exercises' effects in children with oral sensorimotor and swallowing problems; ASHA reports limited high-quality evidence for using them in isolation.",
+        "ASHA says changing a food's taste, texture, temperature and shape is more effective than oral motor exercises for facilitating oral motor patterns such as chewing or tongue lateralisation."
+      ],
+      "how_progress_is_judged": [
+        "In children, the review looked at swallowing physiology, pulmonary health, functional swallowing outcomes and drooling.",
+        "In preterm infants, studies looked at feeding efficiency, sucking pressures, oral feeding and weight gain or growth."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Pediatric Feeding and Swallowing (section: Oral Motor Treatments and Sensory Techniques).",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/pediatric-feeding-and-swallowing/"
+        },
+        {
+          "citation": "Arvedson, J., Clark, H., Lazarus, C., Schooling, T., & Frymark, T. (2010). The effects of oral-motor exercises on swallowing in children: an evidence-based systematic review. Developmental Medicine & Child Neurology, 52(11), 1000-1013. DOI 10.1111/j.1469-8749.2010.03707.x.",
+          "url": "https://doi.org/10.1111/j.1469-8749.2010.03707.x"
+        },
+        {
+          "citation": "Arvedson, J., Clark, H., Lazarus, C., Schooling, T., & Frymark, T. (2010). Evidence-based systematic review: effects of oral motor interventions on feeding and swallowing in preterm infants. American Journal of Speech-Language Pathology, 19(4), 321-340. DOI 10.1044/1058-0360(2010/09-0067).",
+          "url": "https://doi.org/10.1044/1058-0360(2010/09-0067)"
+        }
+      ],
+      "strength": "Evidence: thin and mixed, insufficient to determine effects in children with oral sensorimotor and swallowing problems (Arvedson et al., 2010)"
+    },
+    {
+      "id": "caregiver-feeding-training",
+      "name": "Caregiver feeding training",
+      "full_name": "Caregiver feeding training",
+      "area": "dysphagia",
+      "aliases": [
+        "Caregiver feeding strategy training"
+      ],
+      "modules": [
+        "DYSPH"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "Caregiver coaching helps families support the child's feeding and swallowing and support improvement when the therapist is not present.",
+        "When treatment includes supports in everyday settings, SLPs often give training in how to use strategies for safe swallowing."
+      ],
+      "when_it_fits": [
+        "Caregiver training has been tested in trials for children with paediatric feeding disorder.",
+        "One study examined interventions that parents can deliver at home to improve eating, drinking and swallowing in young children with neurodisability."
+      ],
+      "how_progress_is_judged": [
+        "A review reported change in child feeding behaviours and in unhelpful caregiver mealtime strategies.",
+        "ASHA says dosage depends on individual factors, including the child's medical status, nutritional needs and readiness for oral intake."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Pediatric Feeding and Swallowing.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/pediatric-feeding-and-swallowing/"
+        },
+        {
+          "citation": "Madonna, M., Jeffers, E., & Harding, K. E. (2025). Caregiver training improves child feeding behaviours in children with paediatric feeding disorder and may reduce caregiver stress: A systematic review and meta-analysis. International Journal of Speech-Language Pathology, 27(5), 634-646. DOI 10.1080/17549507.2024.2381459.",
+          "url": "https://doi.org/10.1080/17549507.2024.2381459"
+        },
+        {
+          "citation": "Parr, J., Pennington, L., Taylor, H., Craig, D., Morris, C., et al. (2021). Parent-delivered interventions used at home to improve eating, drinking and swallowing in children with neurodisability: the FEEDS mixed-methods study. Health Technology Assessment, 25(22), 1-208. DOI 10.3310/hta25220.",
+          "url": "https://doi.org/10.3310/hta25220"
+        }
+      ],
+      "strength": "Evidence: high-certainty for feeding behaviours in paediatric feeding disorder; a study of parent-delivered interventions in neurodisability said research reviews found only weak or poor evidence for interventions"
+    },
+    {
+      "id": "iddsi-aligned-diet-progression",
+      "name": "IDDSI-aligned diet progression",
+      "full_name": "International Dysphagia Diet Standardisation Initiative (IDDSI) Framework, used to describe diet progression",
+      "area": "dysphagia",
+      "aliases": [
+        "IDDSI diet progression",
+        "IDDSI"
+      ],
+      "modules": [
+        "DYSPH"
+      ],
+      "chip_areas": [],
+      "propose": "yes",
+      "progress_kind": "none",
+      "what_it_is": [
+        "A framework of globally standardised terms and definitions for texture-modified foods and liquids for people with dysphagia.",
+        "It is a continuum of 8 levels, 0 to 7, identified by numbers, text labels, colour codes, definitions and measurement methods."
+      ],
+      "when_it_fits": [
+        "It was developed to apply to people with dysphagia of all ages, in all care settings and all cultures.",
+        "Texture-modified foods and thickened drinks are commonly used to reduce the risks of choking and aspiration."
+      ],
+      "how_progress_is_judged": [
+        "ASHA's adult guidance says SLPs examine how texture changes affect swallowing physiology, including airway protection, in a comprehensive assessment before recommending them.",
+        "It adds that ongoing assessment can include checking changes in swallow function after intervention, including diet modification."
+      ],
+      "timing_default": null,
+      "timing_source": null,
+      "timing_label": null,
+      "timing_notes": [],
+      "course": false,
+      "criterion": null,
+      "criterion_label": null,
+      "criterion_source": "cue_suggestion",
+      "evidence": [
+        {
+          "citation": "ASHA Practice Portal: Adult Dysphagia.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/"
+        },
+        {
+          "citation": "Cichero, J. A. Y., Lam, P., Steele, C. M., Hanson, B., Chen, J., Dantas, R. O., Duivestein, J., Kayashita, J., Lecko, C., Murray, J., Pillay, M., Riquelme, L., & Stanschus, S. (2017). Development of International Terminology and Definitions for Texture-Modified Foods and Thickened Fluids Used in Dysphagia Management: The IDDSI Framework. Dysphagia, 32(2), 293–314. DOI 10.1007/s00455-016-9758-y.",
+          "url": "https://doi.org/10.1007/s00455-016-9758-y"
+        },
+        {
+          "citation": "Steele, C. M., Alsanei, W. A., Ayanikalath, S., Barbon, C. E. A., Chen, J., Cichero, J. A. Y., Coutts, K., Dantas, R. O., Duivestein, J., Giosa, L., Hanson, B., Lam, P., Lecko, C., Leigh, C., Nagy, A., Namasivayam, A. M., Nascimento, W. V., Odendaal, I., Smith, C. H., & Wang, H. (2015). The Influence of Food Texture and Liquid Consistency Modification on Swallowing Physiology and Function: A Systematic Review. Dysphagia, 30(1), 2–26. DOI 10.1007/s00455-014-9578-x.",
+          "url": "https://doi.org/10.1007/s00455-014-9578-x"
+        }
+      ],
+      "strength": "Evidence: thin; the framework came from systematic review and stakeholder consultation"
+    }
+  ]
+}
